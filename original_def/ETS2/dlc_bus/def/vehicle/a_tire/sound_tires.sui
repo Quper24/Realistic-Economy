@@ -1,0 +1,8 @@
+# Configuration of the tires sounds for the specific bus.
+
+	sounds:5
+	sounds[]: "asphalt|/sound/bus/tires/asphalt.soundref"
+	sounds[]: "gravel|/sound/bus/tires/gravel.soundref"
+	sounds[]: "grass|/sound/bus/tires/grass.soundref"
+	sounds[]: "snow|/sound/bus/tires/snow.soundref"
+	sounds[]: "rumble|/sound/bus/tires/rumble.soundref"

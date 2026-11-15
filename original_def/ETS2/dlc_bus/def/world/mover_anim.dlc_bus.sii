@@ -1,0 +1,278 @@
+SiiNunit
+{
+
+###############
+# ---START--- #
+###############
+
+################################
+# busAL MALE/FEMALE ANIMATIONS #
+#################################
+
+#############################
+### FEMALE STANDING IDLES ###
+#############################
+
+mover_anim : mover_anim.xfst1
+{
+	model_anim: "/asset/animation/woman/meso_standing_idle_01.pma"
+	group_tags[]: busf
+	group_tags[]: skirt
+}
+
+mover_anim : mover_anim.xfst2
+{
+	model_anim: "/asset/animation/woman/meso_standing_idle_02.pma"
+	group_tags[]: busf
+}
+
+mover_anim : mover_anim.xfst3
+{
+	model_anim: "/asset/animation/woman/meso_standing_idle_03.pma"
+	group_tags[]: busf
+	group_tags[]: skirt
+}
+
+#############################
+### MALE STANDING IDLES ###
+#############################
+
+mover_anim : mover_anim.xmst1
+{
+	model_anim: "/asset/animation/man/meso_standing_idle_01.pma"
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmst2
+{
+	model_anim: "/asset/animation/man/meso_standing_idle_02.pma"
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmst3
+{
+	model_anim: "/asset/animation/man/meso_standing_idle_03.pma"
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmst4
+{
+	model_anim: "/asset/animation/man/meso_standing_idle_04.pma"
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmst5
+{
+	model_anim: "/asset/animation/man/meso_standing_idle_05.pma"
+	group_tags[]: busm
+}
+
+############################
+### MALE STANDING MOBILE ###
+############################
+
+mover_anim : mover_anim.xmstm1
+{
+	model_anim: "/asset/animation/man/meso_standing_mobile_01.pma"
+	props[]: mover_props.mob_cm_id1
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmstm2
+{
+	model_anim: "/asset/animation/man/meso_standing_mobile_02.pma"
+	props[]: mover_props.mob_cm_id2
+	group_tags[]: busm
+}
+
+######################
+### FEMALE walking ###
+######################
+
+mover_anim : mover_anim.xfwk1
+{
+	model_anim: "/asset/animation/woman/meso_walking_01.pma"
+	group_tags[]: busf
+
+}
+
+mover_anim : mover_anim.xfwk2
+{
+	model_anim: "/asset/animation/woman/meso_walking_02.pma"
+	group_tags[]: busf
+
+}
+
+####################
+### MALE walking ###
+####################
+
+mover_anim : mover_anim.xmwk1
+{
+	model_anim: "/asset/animation/man/meso_walking_01.pma"
+	group_tags[]: busm
+}
+
+###########################
+### MALE walking mobile ###
+###########################
+
+mover_anim : mover_anim.xmwkm1
+{
+	model_anim: "/asset/animation/man/meso_walking_mobile_01.pma"
+	props[]: mover_props.mob_cm_wk1
+	group_tags[]: busm
+}
+
+mover_anim : mover_anim.xmwkm2
+{
+	model_anim: "/asset/animation/man/meso_walking_mobile_02.pma"
+	props[]: mover_props.mob_cm_wk2
+	group_tags[]: busm
+}
+
+##############################
+### FEMALE STANDING MOBILE ###
+##############################
+
+mover_anim : mover_anim.xfmst1
+{
+	model_anim: "/asset/animation/woman/meso_standing_mobile_01.pma"
+	group_tags[]: busf
+
+	props[]: mover_props.mob_cf_id1
+}
+
+mover_anim : mover_anim.xfmst2
+{
+	model_anim: "/asset/animation/woman/meso_standing_mobile_02.pma"
+	group_tags[]: busf
+
+	props[]: mover_props.mob_cf_id2
+}
+
+######################
+### FEMALE SITTING ###
+######################
+
+mover_anim : mover_anim.xfsit1
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_01.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xfsit2
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_02.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+
+	props[]: mover_props.magazine1
+}
+
+mover_anim : mover_anim.xfsit3
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_03.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xf4
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_04.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xf5
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_05.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xf6
+{
+	model_anim: "/asset/animation/woman/f_bus_sitting_06.pma"
+	group_tags[]: busfs
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: sitting
+}
+
+####################
+### MALE SITTING ###
+####################
+
+mover_anim : mover_anim.xmsit1
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_01.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xmsit2
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_02.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xmsit3
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_03.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+
+	props[]: mover_props.mobile1
+}
+
+mover_anim : mover_anim.xmsit4
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_04.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xmsit5
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_05.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+}
+
+mover_anim : mover_anim.xmsit6
+{
+	model_anim: "/asset/animation/man/m_bus_sitting_06.pma"
+	group_tags[]: busms
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: sitting
+}
+
+#############
+# ---END--- #
+#############
+
+}

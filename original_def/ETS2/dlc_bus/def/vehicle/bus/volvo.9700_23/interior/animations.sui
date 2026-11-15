@@ -1,0 +1,52 @@
+	generic_anim: "/vehicle/bus/volvo_9700_23/interior/model/generic_anim.pma"
+
+
+	wiper_anim: "/vehicle/bus/volvo_9700_23/interior/model/wiper_anim.pma"
+	wiper_duration_and_delay[]: (1.8, 2.0)
+	wiper_duration_and_delay[]: (1.8, 0.0)
+	wiper_duration_and_delay[]: (1.0, 0.0)
+
+	
+	wheel_updown_anim: "/vehicle/bus/volvo_9700_23/interior/model/wheel_updown_anim.pma"
+    wheel_updown_anim_default: 0.6
+	wheel_frontback_anim: "/vehicle/bus/volvo_9700_23/interior/model/wheel_frontback_anim.pma"
+	wheel_frontback_anim_default: 0.6
+
+
+	engine_start_anim: "/vehicle/bus/volvo_9700_23/interior/model/engine_start_anim.pma"
+
+
+	entrance_doors_anim: "/vehicle/bus/volvo_9700_23/interior/model/entrance_doors_anim.pma"
+
+
+	retarder_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/retarder_stick_anim.pma"
+	auto_transmission_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/auto_transmission_stick_anim.pma"
+
+
+	light_horn_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/light_horn_stick_anim.pma"
+	high_beam_anim: "/vehicle/bus/volvo_9700_23/interior/model/high_beam_anim.pma"
+	blinker_anim: "/vehicle/bus/volvo_9700_23/interior/model/blinker_anim.pma"
+	blinker_delay: 0.333
+	wiper_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/wiper_stick_anim.pma"
+	parking_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/parking_stick_anim.pma"
+	
+	
+	lights_anim: "/vehicle/bus/volvo_9700_23/interior/model/lights_anim.pma"
+	
+	
+	flasher_4way_anim: "/vehicle/bus/volvo_9700_23/interior/model/flasher_4way_anim.pma"
+	button_4way: "/vehicle/bus/volvo_9700_23/interior/model/button_4way.pma"
+	
+	left_window_anim: "/vehicle/bus/volvo_9700_23/interior/model/left_window_anim.pma"
+	left_window_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/left_window_stick_anim.pma"
+
+	windscreen_left_shade_anim: "/vehicle/bus/volvo_9700_23/interior/model/windscreen_left_shade_anim.pma"
+	windscreen_left_shade_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/windscreen_left_shade_stick_anim.pma"
+	
+	indicator_generic: "/vehicle/bus/volvo_9700_23/interior/model/indicator_generic.pma"
+	indicator_stop: "/vehicle/bus/volvo_9700_23/interior/model/indicator_stop.pma"
+	button_parking_brake: "/vehicle/bus/volvo_9700_23/interior/model/button_parking_brake.pma"
+	indicator_warning: "/vehicle/bus/volvo_9700_23/interior/model/indicator_warning.pma"
+
+	frontdoor_stick_anim: "/vehicle/bus/volvo_9700_23/interior/model/frontdoor_stick_anim.pma"
+	indicator_entrance_doors: "/vehicle/bus/volvo_9700_23/interior/model/indicator_entrance_doors.pma"

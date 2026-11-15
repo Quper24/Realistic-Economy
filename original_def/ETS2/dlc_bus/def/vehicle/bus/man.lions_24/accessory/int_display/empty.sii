@@ -1,0 +1,10 @@
+SiiNunit
+{
+accessory_addon_data : empty.man.lions_24.int_display
+{
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/int_display/empty.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/int_display/empty.pmd"
+	# exterior_model_uk: "/vehicle/bus/man_lions_24/accessory/int_display/empty.pmd"
+	# interior_model_uk: "/vehicle/bus/man_lions_24/accessory/int_display/empty.pmd"
+}
+}

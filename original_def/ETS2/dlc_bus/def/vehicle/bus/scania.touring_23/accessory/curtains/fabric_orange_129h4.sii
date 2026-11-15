@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : fab_or_129h4.scania.touring_23.curtains
+{
+	name: "@@curtains_fabric_orange@@"
+	price: 900
+	unlock: 3
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/curtains/fabric_129h4_int_orange"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/curtains/fabric_129h4.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/curtains/fabric_129h4_int.pmd"
+
+	variant: default
+	look: orange
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

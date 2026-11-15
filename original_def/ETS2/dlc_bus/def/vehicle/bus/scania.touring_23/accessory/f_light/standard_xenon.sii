@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_xen.scania.touring_23.f_light
+{
+	name: "@@f_light_standard_xenon@@"
+	price: 530
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/f_light/standard_xenon"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/f_light/standard_xenon.pmd"
+}
+}

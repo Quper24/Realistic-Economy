@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_rim_data : scania.bcover
+{
+	name: "@@rcover_scania_chromed@@"
+	price: 1275
+	unlock: 0
+	model: "/vehicle/bus/upgrade/wheel/cover/rear_hub_cover_scania.pmd"
+	icon: "bus/upgrade/wheel/cover/rear_hub_cover_scania"
+	part_type: factory
+
+	suitable_for[]: "*.scania.*.chassis"
+}
+}

@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_data : amb_bl_137h6.scania.touring_23.intlight_bgr
+{
+	name: "@@intlight_bgr_blue@@"
+	price: 1100
+	unlock: 8
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	icon: "bus/scania_touring_23/accessory/intlight_bgr/ambient_137h6_int_intl_blue"
+
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/intlight_bgr/ambient_137h6_int.pmd"
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/intlight_bgr/ambient_137h6.pmd"
+
+	variant: blue
+	look: intl_blue
+
+	suitable_for[]: "137h6.scania.touring_23.cabin"
+}
+}

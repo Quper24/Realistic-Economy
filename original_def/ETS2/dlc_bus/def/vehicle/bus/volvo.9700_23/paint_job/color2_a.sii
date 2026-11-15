@@ -1,0 +1,8 @@
+SiiNunit
+{
+accessory_paint_job_data : color2_a.volvo.9700_23.paint_job
+{
+@include "color2_settings.sui"
+	suitable_for[]: "143d6.volvo.9700_23.cabin"
+}
+}

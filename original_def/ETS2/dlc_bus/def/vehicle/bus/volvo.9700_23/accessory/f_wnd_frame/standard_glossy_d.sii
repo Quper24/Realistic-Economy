@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : std_glo_d.volvo.9700_23.f_wnd_frame
+{
+	name: "@@f_wnd_frame_standard_glossy@@"
+	price: 850
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/f_wnd_frame/standard_gloss"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/f_wnd_frame/standard_gloss.pmd"
+
+	suitable_for[]: "143d6.volvo.9700_23.cabin"
+}
+}

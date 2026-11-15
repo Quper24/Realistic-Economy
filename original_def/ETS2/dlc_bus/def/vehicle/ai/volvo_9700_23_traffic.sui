@@ -1,0 +1,53 @@
+traffic_vehicle : traffic.volvo.9700_23.dd_143_6x24
+{
+	accessories[]: .volvo.9700_23.dd_143_6x24.chassis
+	accessories[]: .volvo.9700_23.dd_143_6x24.fwheel
+	accessories[]: .volvo.9700_23.dd_143_6x24.rwheel1
+	accessories[]: .volvo.9700_23.dd_143_6x24.fwheel2
+
+	max_speed: 90
+
+	vehicle_mass: 26500
+	engine_power: 420
+	
+	sound_move[]: "/sound/traffic/bus_1.soundref"
+	sound_horn[]: "/sound/traffic/bus_horn_1.soundref"
+
+	#color from upgrade shop
+	color[]: (0.8307, 0.8307, 0.8307) #white
+	color[]: (0.514918, 0.496933, 0.456411) 
+	color[]: (0.002428, 0.283149, 0.597202) #jamaica blue
+	color[]: (0.366253, 0.366253, 0.366253) #silver
+	color[]: (1.000000, 0.198000, 0.004300) #electricorange
+	color[]: (0.701102, 0.584079, 0.008023) #tuscanyellow
+	color[]: (0.799103, 0.042311, 0.042311) #flamered
+	color[]: (0.006049, 0.006049, 0.006049) #black 
+	color[]: (0.104616, 0.434154, 0.003347) #mantis green
+
+	tags[]: coach
+	tags[]: passenger
+
+	spawn_ratio: 1
+
+@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .volvo.9700_23.dd_143_6x24.chassis
+{
+	data_path: "/def/vehicle/ai/bus/volvo.9700_23/volvo_9700_dd_143_6x24.sii"
+}
+vehicle_wheel_accessory: .volvo.9700_23.dd_143_6x24.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .volvo.9700_23.dd_143_6x24.rwheel1
+{
+	offset: 0
+	data_path: "/def/vehicle/r_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .volvo.9700_23.dd_143_6x24.fwheel2
+{
+	offset: 2
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}

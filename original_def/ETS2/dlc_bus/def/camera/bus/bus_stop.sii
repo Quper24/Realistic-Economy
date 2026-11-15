@@ -1,0 +1,32 @@
+SiiNunit
+{
+cutscene_action : _nameless.cutscene_act.1
+{
+	cutscene_time: 0.0
+
+	command: "ui_create"
+
+	str_params[]: "ui"
+	str_params[]: "/ui/bus_stop_cutscene.sii"
+}
+
+cutscene_action : _nameless.cutscene_act.2
+{
+	cutscene_time: 0.0
+
+	command: "ui_show"
+
+	str_params[]: "ui"
+}
+
+
+cutscene_action : _nameless.cutscene_act.3
+{
+	cutscene_time: 50.0
+
+	command: "ui_hide"
+
+	str_params[]: "ui"
+}
+
+}

@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_rim_data : 3_scania.acover
+{
+	name: "@@fcover_scania_pacific@@"
+	price: 750
+	unlock: 15
+	icon: "cover/front_hub_cover_03_scania"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/cover/front_hub_cover_03.pmd"
+	look: "scania"
+	
+	suitable_for[]: "*.scania.*.chassis"
+}
+}

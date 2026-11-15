@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : fab_bk_121h4.man.lions_24.curtains
+{
+	name: "@@curtains_fabric_black@@"
+	price: 870
+	unlock: 3
+
+	icon: "bus/man_lions_24/accessory/curtains/fabric_121h4_int_black"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/curtains/fabric_121h4.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/curtains/fabric_121h4_int.pmd"
+
+	variant: default
+	look: black
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

@@ -1,0 +1,282 @@
+SiiNunit
+{
+vehicle : .bus {
+	accessories[]: .data
+	accessories[]: .chassis
+	accessories[]: .cabin
+	accessories[]: .engine
+	accessories[]: .transm
+	accessories[]: .interior
+	accessories[]: .headl
+	accessories[]: .paint
+	accessories[]: .tank
+	accessories[]: .a_disc
+	accessories[]: .a_disc2
+	accessories[]: .a_hub
+	accessories[]: .a_hub2
+	accessories[]: .a_nuts
+	accessories[]: .a_nuts2
+	accessories[]: .a_tire
+	accessories[]: .a_tire2
+	accessories[]: .b_disc
+	accessories[]: .b_hub
+	accessories[]: .b_nuts
+	accessories[]: .b_tire
+	accessories[]: .bus_panel
+	accessories[]: .carpet
+	accessories[]: .codrv_seat
+	accessories[]: .curtains
+	accessories[]: .f_bumper
+	accessories[]: .f_intake
+	accessories[]: .f_light
+	accessories[]: .f_logo
+	accessories[]: .f_mudflap
+	accessories[]: .f_wnd_frame
+	accessories[]: .int_display
+	accessories[]: .intlight_bgr
+	accessories[]: .mirror
+	accessories[]: .p_seats
+	accessories[]: .r_badge
+	accessories[]: .r_bumper
+	accessories[]: .r_light
+	accessories[]: .r_logo
+	accessories[]: .r_mudflap
+	accessories[]: .r_panel
+	accessories[]: .rv_mirror
+	accessories[]: .steering_w
+	accessories[]: .warnsticker
+}
+
+vehicle_accessory : .data {
+	data_path: "/def/vehicle/bus/volvo.9700_23/data.sii"
+}
+
+
+vehicle_accessory : .chassis {
+	data_path: "/def/vehicle/bus/volvo.9700_23/chassis/143_6x24.sii"
+}
+
+
+vehicle_accessory : .cabin {
+	data_path: "/def/vehicle/bus/volvo.9700_23/cabin/143d6.sii"
+}
+
+
+vehicle_accessory : .engine {
+	data_path: "/def/vehicle/bus/volvo.9700_23/engine/d13k460.sii"
+}
+
+
+vehicle_accessory : .transm {
+	data_path: "/def/vehicle/bus/volvo.9700_23/transmission/at2612f_r.sii"
+}
+
+
+vehicle_accessory : .interior {
+	data_path: "/def/vehicle/bus/volvo.9700_23/interior/standard_143d6.sii"
+}
+
+
+vehicle_accessory : .headl {
+	data_path: "/def/vehicle/bus/volvo.9700_23/head_light/xenon.sii"
+}
+
+
+vehicle_paint_job_accessory : .paint {
+	data_path: "/def/vehicle/bus/volvo.9700_23/paint_job/color1_a.sii"
+}
+
+
+vehicle_addon_accessory : .tank {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/tank/2x205l.sii"
+}
+
+
+vehicle_wheel_accessory : .a_disc {
+	offset: 0
+	data_path: "/def/vehicle/a_disc/front_disc_02_matt_gray.sii"
+}
+
+
+vehicle_wheel_accessory : .a_disc2 {
+	offset: 2
+	data_path: "/def/vehicle/a_disc/front_disc_02_matt_gray.sii"
+}
+
+
+vehicle_wheel_accessory : .a_hub {
+	offset: 0
+	data_path: "/def/vehicle/a_hub/front_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .a_hub2 {
+	offset: 2
+	data_path: "/def/vehicle/a_hub/front_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .a_nuts {
+	offset: 0
+	data_path: "/def/vehicle/a_nuts/front_nuts_01_steel.sii"
+}
+
+
+vehicle_wheel_accessory : .a_nuts2 {
+	offset: 2
+	data_path: "/def/vehicle/a_nuts/front_nuts_01_steel.sii"
+}
+
+
+vehicle_wheel_accessory : .a_tire {
+	offset: 0
+	data_path: "/def/vehicle/a_tire/1.sii"
+}
+
+
+vehicle_wheel_accessory : .a_tire2 {
+	offset: 2
+	data_path: "/def/vehicle/a_tire/1.sii"
+}
+
+
+vehicle_wheel_accessory : .b_disc {
+	offset: 0
+	data_path: "/def/vehicle/b_disc/rear_disc_01_matt_gray.sii"
+}
+
+
+vehicle_wheel_accessory : .b_hub {
+	offset: 0
+	data_path: "/def/vehicle/b_hub/rear_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .b_nuts {
+	offset: 0
+	data_path: "/def/vehicle/b_nuts/rear_nuts_01_steel.sii"
+}
+
+
+vehicle_wheel_accessory : .b_tire {
+	offset: 0
+	data_path: "/def/vehicle/b_tire/1.sii"
+}
+
+
+vehicle_addon_accessory : .bus_panel {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/bus_panel/standard_160.sii"
+}
+
+
+vehicle_addon_accessory : .carpet {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/carpet/standard_gray_143d6.sii"
+}
+
+
+vehicle_drv_plate_accessory : .codrv_seat {
+	text: ""
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/codrv_seat/standard_black.sii"
+}
+
+
+vehicle_addon_accessory : .curtains {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/curtains/fabric_black_143d6.sii"
+}
+
+
+vehicle_addon_accessory : .f_bumper {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_bumper/standard_paint_d.sii"
+}
+
+
+vehicle_addon_accessory : .f_intake {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_intake/standard_glossy_d.sii"
+}
+
+
+vehicle_addon_accessory : .f_light {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_light/standard_xenon.sii"
+}
+
+
+vehicle_addon_accessory : .f_logo {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_logo/standard.sii"
+}
+
+
+vehicle_addon_accessory : .f_mudflap {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_mudflap/standard.sii"
+}
+
+
+vehicle_addon_accessory : .f_wnd_frame {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/f_wnd_frame/standard_glossy_d.sii"
+}
+
+
+vehicle_addon_accessory : .int_display {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/int_display/empty.sii"
+}
+
+
+vehicle_addon_accessory : .intlight_bgr {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/intlight_bgr/ambient_blue_143d6.sii"
+}
+
+
+vehicle_addon_accessory : .mirror {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/mirror/standard_plastic.sii"
+}
+
+
+vehicle_addon_accessory : .p_seats {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/p_seats/fabric_black_143d6.sii"
+}
+
+
+vehicle_addon_accessory : .r_badge {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_badge/standard_d.sii"
+}
+
+
+vehicle_addon_accessory : .r_bumper {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_bumper/standard_paint.sii"
+}
+
+
+vehicle_addon_accessory : .r_light {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_light/standard.sii"
+}
+
+
+vehicle_addon_accessory : .r_logo {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_logo/standard.sii"
+}
+
+
+vehicle_addon_accessory : .r_mudflap {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_mudflap/standard.sii"
+}
+
+
+vehicle_addon_accessory : .r_panel {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/r_panel/standard_paint_d.sii"
+}
+
+
+vehicle_addon_accessory : .rv_mirror {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/rv_mirror/standard.sii"
+}
+
+
+vehicle_addon_accessory : .steering_w {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/steering_w/standard.sii"
+}
+
+
+vehicle_addon_accessory : .warnsticker {
+	data_path: "/def/vehicle/bus/volvo.9700_23/accessory/warnsticker/dead_angle_warning_143d6.sii"
+}
+
+}

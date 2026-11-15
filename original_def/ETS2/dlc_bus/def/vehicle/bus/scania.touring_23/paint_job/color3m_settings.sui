@@ -1,0 +1,13 @@
+	name: "@@pj_pure_black_metallic@@"
+	price: 12500
+	unlock: 0
+	base_color: (0.052861, 0.052861, 0.052861)
+	flake_clearcoat_rolloff: 4.500000
+	flake_color: (1.000000, 1.000000, 1.000000)
+	flake_density: 0.710000
+	flake_uvscale: 105.000000
+	flip_color: (0.007499, 0.007499, 0.007499)
+	flip_strength: 1.200000
+	flipflake: true
+	part_type: "factory"
+	stock: true

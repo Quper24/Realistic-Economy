@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : daw_121h4.man.lions_24.warnsticker
+{
+	name: "@@warnsticker_dead_angle_warning@@"
+	price: 90
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/warnsticker/standard_121h4"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/warnsticker/standard_121h4.pmd"
+
+	variant: default
+	look: default
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

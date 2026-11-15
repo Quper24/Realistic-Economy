@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_rim_data : scania.acover
+{
+	name: "@@fcover_scania@@"
+	price: 750
+	unlock: 0
+	model: "/vehicle/bus/upgrade/wheel/cover/front_hub_cover_scania.pmd"
+	icon: "bus/upgrade/wheel/cover/front_hub_cover_scania"
+	part_type: factory
+
+	suitable_for[]: "*.scania.touring_23.chassis"
+}
+}

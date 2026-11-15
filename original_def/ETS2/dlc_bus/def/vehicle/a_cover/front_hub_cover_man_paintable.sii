@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_rim_data : man_pnt.acover
+{
+	name: "@@fcover_man_paintable@@"
+	price: 1725
+	unlock: 7
+	icon: "bus/upgrade/wheel/cover/hub_cover_man_paintable"
+	part_type: aftermarket
+
+	model: "/vehicle/bus/upgrade/wheel/cover/front_hub_cover.pmd"
+
+	paintable: true
+
+	suitable_for[]: "2_matt_gray.adisc"
+	suitable_for[]: "2.adisc"
+	suitable_for[]: "5.adisc"
+	suitable_for[]: "7.adisc"
+
+	suitable_for[]: "*.man.*.chassis"
+}
+}

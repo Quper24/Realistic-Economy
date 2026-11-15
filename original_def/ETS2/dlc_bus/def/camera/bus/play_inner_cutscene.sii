@@ -1,0 +1,15 @@
+SiiNunit
+{
+cutscene_action : .action.debug.play
+{
+	cutscene_time: 0
+
+	command: "cutscene"
+
+	str_params[]: "play"
+
+	target_tags[]: play
+	target_range: 20
+}
+
+}

@@ -10,8 +10,8 @@ country_data : country.data.louisiana
 
 	pos: (18000, 0, 45500)
 
-	fuel_price: 1.497274	# 1 liter = 0.264172052 US gallons
-	petrol_price: 0.949514
+	fuel_price: 1.46346	# 1 liter = 0.264172052 US gallons
+	petrol_price: 0.906137
 
 	lights_mandatory: false
 	imperial_units: true

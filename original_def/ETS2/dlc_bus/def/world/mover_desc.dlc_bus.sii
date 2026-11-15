@@ -1,0 +1,3913 @@
+SiiNunit
+{
+
+###############
+# ---START--- #
+###############
+
+###############
+# ---CLOSE--- #
+###############
+
+mover_desc : mover_desc.bus_clf1
+{
+	model_desc: "/asset/character/human/traveller/closeups/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/f_casual_06_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: bara
+	variants[]: dita
+	variants[]: iryna
+	variants[]: macon
+	variants[]: siracuse
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clf2
+{
+	model_desc: "/asset/character/human/traveller/closeups/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/f_casual_09_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: karina
+	variants[]: romana
+	variants[]: svitlana
+	variants[]: kongo
+	variants[]: oklahoma
+
+	looks[]: look_01_01
+	looks[]: look_01_02
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clf3
+{
+	model_desc: "/asset/character/human/traveller/closeups/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/f_casual_10_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: karolina
+	variants[]: nataliia
+	variants[]: radka
+	variants[]: macon
+	variants[]: vegas
+
+	looks[]: look_10_01
+	looks[]: look_10_02
+	looks[]: look_10_03
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clf4
+{
+	model_desc: "/asset/character/human/traveller/closeups/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/f_casual_11_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: alena
+	variants[]: dita
+	variants[]: iryna
+	variants[]: niger
+	variants[]: siracuse
+
+	looks[]: look_11_01
+	looks[]: look_11_02
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clm1
+{
+	model_desc: "/asset/character/human/traveller/closeups/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/m_casual_02_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: tomas
+	variants[]: vlad
+	variants[]: vojta
+	variants[]: jackson
+	variants[]: luisiana
+	variants[]: tomas_cap
+	variants[]: vlad_cap
+	variants[]: vojta_cap
+	variants[]: jackson_cap
+	variants[]: luisiana_cap
+
+	looks[]: 01
+	looks[]: 02
+	looks[]: 03
+	looks[]: 04
+	looks[]: 05
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clm2
+{
+	model_desc: "/asset/character/human/traveller/closeups/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/m_casual_05_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: dominik
+	variants[]: jonas
+	variants[]: lukas
+	variants[]: maroco
+	variants[]: nancy
+	variants[]: dominik_cap
+	variants[]: jonas_cap
+	variants[]: lukas_cap
+	variants[]: maroco_cap
+	variants[]: nancy_cap
+
+	looks[]: 01
+	looks[]: 02
+	looks[]: 03
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_clm3
+{
+	model_desc: "/asset/character/human/traveller/closeups/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/closeups/m_casual_08_mov_lod1.pmd"
+
+	lod_distances[]: 12
+
+	variants[]: frantisek
+	variants[]: jan
+	variants[]: jonas
+	variants[]: memphis
+	variants[]: orleans
+	variants[]: franta_cap
+	variants[]: jan_cap
+	variants[]: jonas_cap
+	variants[]: memphis_cap
+	variants[]: orleans_cap
+
+	group_tags[]: high
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+#################
+# ---FEMALES--- #
+#################
+
+mover_desc : mover_desc.bus_f1x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f1x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f1x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f1x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f1x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f1x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: macon
+	looks[]: macon
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+
+mover_desc : mover_desc.bus_f2x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f2x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f2x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f2x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: natalia
+	looks[]: natalia
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f2x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f2x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: oklahoma
+	looks[]: oklahoma
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f3x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f3x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: natalia
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f3x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f3x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f3x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f3x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: kongo
+	looks[]: kongo
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+
+mover_desc : mover_desc.bus_f4x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena1
+	looks[]: alena2
+	looks[]: alena3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f4x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara1
+	looks[]: bara2
+	looks[]: bara3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f4x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita1
+	looks[]: dita2
+	looks[]: dita3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f4x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna1
+	looks[]: iryna2
+	looks[]: iryna3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f4x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina1
+	looks[]: karina2
+	looks[]: karina3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f4x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: miami
+	looks[]: miami1
+	looks[]: miami2
+	looks[]: miami3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f5x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f5x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f5x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: nataliia
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f5x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f5x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f5x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: oklahoma
+	looks[]: oklahoma
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f6x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: kongo
+	looks[]: kongo
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+# mover_desc : mover_desc.bus_f7
+# {
+# 	model_desc: "/asset/character/human/traveller/f_casual_07_mov.pmd"
+# 	lods[]: "/asset/character/human/traveller/f_casual_07_mov_lod1.pmd"
+# 	lods[]: "/asset/character/human/traveller/f_casual_07_mov_lod2.pmd"
+# 	lods[]: "/asset/character/human/traveller/f_casual_07_mov_lod3.pmd"
+# 	lods[]: "/asset/character/human/traveller/f_casual_07_mov_lod4.pmd"
+# 	lods[]: "/asset/character/human/traveller/f_casual_07_mov_lod5.pmd"
+# 	lod_distances[]: 4
+# 	lod_distances[]: 12
+# 	lod_distances[]: 25
+# 	lod_distances[]: 60
+# 	lod_distances[]: 250
+# #	variants[]: alena
+# #	variants[]: bara
+# #	variants[]: dita
+# 	variants[]: iryna
+# 	variants[]: karina
+# 	variants[]: karolina
+# 	variants[]: nataliia
+# 	variants[]: radka
+# #	variants[]: romana
+# #	variants[]: svitlana
+# #	variants[]: kongo
+# #	variants[]: macon
+# #	variants[]: miami
+# 	variants[]: niger
+# #	variants[]: oklahoma
+# #	variants[]: siracuse
+# #	variants[]: vegas
+# 	group_tags[]: busf
+# }
+
+mover_desc : mover_desc.bus_f8x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f8x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f8x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f8x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f8x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f8x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: siracuse
+	looks[]: siracuse
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita1
+	looks[]: dita2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna1
+	looks[]: iryna2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina1
+	looks[]: karina2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina1
+	looks[]: karolina2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: natalia1
+	looks[]: natalia2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f9x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: macon
+	looks[]: macon1
+	looks[]: macon2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena1
+	looks[]: alena2
+	looks[]: alena3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara1
+	looks[]: bara2
+	looks[]: bara3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita1
+	looks[]: dita2
+	looks[]: dita3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna1
+	looks[]: iryna2
+	looks[]: iryna3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina1
+	looks[]: karina2
+	looks[]: karina3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f10x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: siracuse
+	looks[]: siracuse1
+	looks[]: siracuse2
+	looks[]: siracuse3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+
+mover_desc : mover_desc.bus_f11x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara1
+	looks[]: bara2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f11x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna1
+	looks[]: iryna2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f11x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina1
+	looks[]: karolina2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f11x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka1
+	looks[]: radka2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f11x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana1
+	looks[]: svitlana2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f11x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_11_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_11_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: macon
+	looks[]: macon1
+	looks[]: macon2
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_f12x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f12x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f12x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f12x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: natalia
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f12x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f12x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_12_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_12_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vegas
+	looks[]: vegas
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: natalia
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f13x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_13_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_13_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: miami
+	looks[]: miami
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dita
+	looks[]: dita1
+	looks[]: dita2
+	looks[]: dita3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna1
+	looks[]: iryna2
+	looks[]: iryna3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nataliia
+	looks[]: natalia1
+	looks[]: natalia2
+	looks[]: natalia3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: radka
+	looks[]: radka1
+	looks[]: radka2
+	looks[]: radka3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana1
+	looks[]: svitlana2
+	looks[]: svitlana3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f14x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_14_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_14_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: niger
+	looks[]: niger1
+	looks[]: niger2
+	looks[]: niger3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: alena
+	looks[]: alena1
+	looks[]: alena2
+	looks[]: alena3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: bara
+	looks[]: bara1
+	looks[]: bara2
+	looks[]: bara3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina1
+	looks[]: karina2
+	looks[]: karina3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina1
+	looks[]: karolina2
+	looks[]: karolina3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana1
+	looks[]: romana2
+	looks[]: romana3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f15x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_15_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_15_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: oklahoma
+	looks[]: oklahoma1
+	looks[]: oklahoma2
+	looks[]: oklahoma3
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f16x1
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: iryna
+	looks[]: iryna
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+
+mover_desc : mover_desc.bus_f16x2
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karina
+	looks[]: karina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+mover_desc : mover_desc.bus_f16x3
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: karolina
+	looks[]: karolina
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+mover_desc : mover_desc.bus_f16x4
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: romana
+	looks[]: romana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+mover_desc : mover_desc.bus_f16x5
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: svitlana
+	looks[]: svitlana
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+mover_desc : mover_desc.bus_f16x6
+{
+	model_desc: "/asset/character/human/traveller/f_casual_16_mov.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/f_casual_16_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vegas
+	looks[]: vegas
+
+	group_tags[]: busf
+	group_tags[]: bus
+	group_tags[]: female
+}
+###############
+# ---MALES--- #
+###############
+
+mover_desc : mover_desc.bus_mx1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jonas
+	variants[]: jonas_cap
+	variants[]: jonas_hair
+
+	looks[]: jonas1
+	looks[]: jonas2
+	looks[]: jonas3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_mx2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: lukas
+	variants[]: lukas_cap
+	variants[]: lukas_hair
+
+	looks[]: lukas1
+	looks[]: lukas2
+	looks[]: lukas3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_mx3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: marian
+	variants[]: marian_cap
+	variants[]: marian_hair
+
+	looks[]: marian1
+	looks[]: marian2
+	looks[]: marian3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_mx4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vlad
+	variants[]: vlad_cap
+	variants[]: vlad_hair
+
+	looks[]: vlad1
+	looks[]: vlad2
+	looks[]: vlad3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_mx5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta1
+	looks[]: vojta2
+	looks[]: vojta3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_mx6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_01_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_01_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: yemen
+	variants[]: yemen_cap
+
+	looks[]: yemen1
+	looks[]: yemen2
+	looks[]: yemen3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dominik
+	variants[]: dominik_hair
+	variants[]: dominik_cap
+	looks[]: dominik1
+	looks[]: dominik2
+	looks[]: dominik3
+	looks[]: dominik4
+	looks[]: dominik5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: frantisek
+	variants[]: franta_hair
+	variants[]: franta_cap
+	looks[]: frantisek1
+	looks[]: frantisek2
+	looks[]: frantisek3
+	looks[]: frantisek4
+	looks[]: frantisek5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jan
+	variants[]: jan_hair
+	variants[]: jan_cap
+	looks[]: jan1
+	looks[]: jan2
+	looks[]: jan3
+	looks[]: jan4
+	looks[]: jan5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+	variants[]: maksim_hair
+	variants[]: maksim_cap
+	looks[]: maksim1
+	looks[]: maksim2
+	looks[]: maksim3
+	looks[]: maksim4
+	looks[]: maksim5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_hair
+	variants[]: tomas_cap
+	looks[]: tomas1
+	looks[]: tomas2
+	looks[]: tomas3
+	looks[]: tomas4
+	looks[]: tomas5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m2x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_02_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_02_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jackson
+	variants[]: jackson_cap
+	looks[]: jackson1
+	looks[]: jackson2
+	looks[]: jackson3
+	looks[]: jackson4
+	looks[]: jackson5
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: frantisek
+	variants[]: franta_cap
+	variants[]: franta_hair
+
+	looks[]: frantisek1
+	looks[]: frantisek2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jonas
+	variants[]: jonas_cap
+	variants[]: jonas_hair
+
+	looks[]: jonas1
+	looks[]: jonas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+	variants[]: maksim_cap
+	variants[]: maksim_hair
+
+	looks[]: maksim1
+	looks[]: maksim2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_cap
+	variants[]: tomas_hair
+
+	looks[]: tomas1
+	looks[]: tomas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta1
+	looks[]: vojta2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m3x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_03_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_03_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: luisiana
+	variants[]: luisiana_cap
+
+	looks[]: luisiana1
+	looks[]: luisiana2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+	variants[]: dominik
+	variants[]: dominik_cap
+	variants[]: dominik_hair
+
+	looks[]: dominik1
+	looks[]: dominik2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jan
+	variants[]: jan_cap
+	variants[]: jan_hair
+
+	looks[]: jan1
+	looks[]: jan2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: lukas
+	variants[]: lukas_cap
+	variants[]: lukas_hair
+
+	looks[]: lukas1
+	looks[]: lukas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: marian
+	variants[]: marian_cap
+	variants[]: marian_hair
+
+	looks[]: marian1
+	looks[]: marian2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vlad
+	variants[]: vlad_cap
+	variants[]: vlad_hair
+
+	looks[]: vlad1
+	looks[]: vlad2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m4x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_04_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_04_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maroco
+	variants[]: maroco_cap
+
+	looks[]: maroco1
+	looks[]: maroco2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: frantisek
+	variants[]: franta_cap
+	variants[]: franta_hair
+
+	looks[]: frantisek1
+	looks[]: frantisek2
+	looks[]: frantisek3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jonas
+	variants[]: jonas_cap
+	variants[]: jonas_hair
+
+	looks[]: jonas1
+	looks[]: jonas2
+	looks[]: jonas3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+	variants[]: maksim_cap
+	variants[]: maksim_hair
+
+	looks[]: maksim1
+	looks[]: maksim2
+	looks[]: maksim3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_cap
+	variants[]: tomas_hair
+
+	looks[]: tomas1
+	looks[]: tomas2
+	looks[]: tomas3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta1
+	looks[]: vojta2
+	looks[]: vojta3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m5x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_05_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_05_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: memphis
+	variants[]: memphis_cap
+
+	looks[]: memphis1
+	looks[]: memphis2
+	looks[]: memphis3
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dominik
+	variants[]: dominik_cap
+	variants[]: dominik_hair
+
+	looks[]: dominik1
+	looks[]: dominik2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: frantisek
+	variants[]: franta_cap
+	variants[]: franta_hair
+
+	looks[]: frantisek1
+	looks[]: frantisek2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jan
+	variants[]: jan_cap
+	variants[]: jan_hair
+
+	looks[]: jan1
+	looks[]: jan2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jonas
+	variants[]: jonas_cap
+	variants[]: jonas_hair
+
+	looks[]: jonas1
+	looks[]: jonas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: lukas
+	variants[]: lukas_cap
+	variants[]: lukas_hair
+
+	looks[]: lukas1
+	looks[]: lukas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m6x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_06_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_06_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: nancy
+	variants[]: nancy_cap
+
+	looks[]: nancy1
+	looks[]: nancy2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+
+	looks[]: maksim
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: marian
+
+	looks[]: marian
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vlad
+
+	looks[]: vlad
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+
+	looks[]: vojta
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m7x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_07_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_07_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: orleans
+
+	looks[]: orleans
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jan
+	variants[]: jan_cap
+	variants[]: jan_hair
+
+	looks[]: jan
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+	variants[]: maksim_cap
+	variants[]: maksim_hair
+
+	looks[]: maksim
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_cap
+	variants[]: tomas_hair
+
+	looks[]: tomas
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vlad
+	variants[]: vlad_cap
+	variants[]: vlad_hair
+
+	looks[]: vlad
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m8x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_08_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_08_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: jackson
+	variants[]: jackson_cap
+
+	looks[]: jackson
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: dominik
+	variants[]: dominik_cap
+	variants[]: dominik_hair
+
+	looks[]: dominik1
+	looks[]: dominik2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: frantisek
+	variants[]: franta_cap
+	variants[]: franta_hair
+
+	looks[]: frantisek1
+	looks[]: frantisek2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: lukas
+	variants[]: lukas_cap
+	variants[]: lukas_hair
+
+	looks[]: lukas1
+	looks[]: lukas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_cap
+	variants[]: tomas_hair
+
+	looks[]: tomas1
+	looks[]: tomas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta1
+	looks[]: vojta2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m9x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_09_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_09_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: luisiana
+	variants[]: luisiana_cap
+
+	looks[]: luisiana1
+	looks[]: luisiana2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x1
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: maksim
+	variants[]: maksim_cap
+	variants[]: maksim_hair
+
+	looks[]: maksim1
+	looks[]: maksim2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x2
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: marian
+	variants[]: marian_cap
+	variants[]: marian_hair
+
+	looks[]: marian1
+	looks[]: marian2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x3
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: tomas
+	variants[]: tomas_cap
+	variants[]: tomas_hair
+
+	looks[]: tomas1
+	looks[]: tomas2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x4
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vlad
+	variants[]: vlad_cap
+	variants[]: vlad_hair
+
+	looks[]: vlad1
+	looks[]: vlad2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x5
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: vojta
+	variants[]: vojta_cap
+	variants[]: vojta_hair
+
+	looks[]: vojta1
+	looks[]: vojta2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+mover_desc : mover_desc.bus_m10x6
+{
+	model_desc: "/asset/character/human/traveller/m_casual_10_mov.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod1.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod2.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod3.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod4.pmd"
+	lods[]: "/asset/character/human/traveller/m_casual_10_mov_lod5.pmd"
+	lod_distances[]: 4
+	lod_distances[]: 12
+	lod_distances[]: 25
+	lod_distances[]: 60
+	lod_distances[]: 250
+
+	variants[]: yemen
+	variants[]: yemen_cap
+
+	looks[]: yemen1
+	looks[]: yemen2
+
+	group_tags[]: busm
+	group_tags[]: bus
+	group_tags[]: male
+	group_tags[]: seat
+}
+
+#############
+# ---END--- #
+#############
+
+}

@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std.scania.touring_23.r_mudflap
+{
+	name: "@@mudflap_standard@@"
+	price: 120
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/r_mudflap/standard"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/r_mudflap/standard.pmd"
+}
+}

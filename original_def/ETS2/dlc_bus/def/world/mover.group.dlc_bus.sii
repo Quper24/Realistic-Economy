@@ -1,0 +1,107 @@
+SiiNunit
+{
+
+
+###############
+# ---START--- #
+###############
+
+#################
+# CASUAL PEOPLE #
+#################
+
+mover_model_group : mover.bus_f
+{
+	mover_name: "bus females standing"
+	desc_tags[]: busf
+	anim_tags[]: busf
+	anim_tags[]: skirt
+	pedestrian: true
+}
+
+mover_model_group : mover.bus_m
+{
+	mover_name: "bus males standing"
+	desc_tags[]: busm
+	anim_tags[]: busm
+	pedestrian: true
+}
+
+mover_model_group : mover.bus_f_sit
+{
+	mover_name: "bus females sitting"
+	desc_tags[]: busf
+	desc_tags[]: seat
+	anim_tags[]: busfs
+	pedestrian: true
+}
+
+mover_model_group : mover.bus_m_sit
+{
+	mover_name: "bus males sitting"
+	desc_tags[]: busm
+	anim_tags[]: busms
+	pedestrian: true
+}
+
+###############
+# STATIC LODS #
+###############
+
+# bus_passenger_data: passengers.common
+# {
+# 
+# 	hight_detail_mover:	mover.bus.pass.high
+# 	medium_detail_mover:	mover.bus.pass.medium
+# 	low_detail_mover:	mover.bus.pass.low
+# 
+# }
+
+mover_model_group : mover.bus_hd
+{
+	mover_name: "bus passengers high detail"
+
+	desc_tags[]: bus
+	desc_tags[]: seat
+	desc_tags[]: high
+
+	anim_tags[]: bus
+	anim_tags[]: sitting
+
+#	static_lod_index: 0
+}
+
+# mover_model_group : mover.bus_md
+# {
+# 	mover_name: "bus passengers medium detail"
+# 
+# 	desc_tags[]: bus
+# 	desc_tags[]: seat
+# 	desc_tags[]: mid
+# 
+# 	anim_tags[]: bus
+# 	anim_tags[]: sitting
+# 
+# 	static_lod_index: 0
+# }
+# 
+# mover_model_group : mover.bus_ld
+# {
+# 	mover_name: "bus passengers low detail"
+# 
+# 	desc_tags[]: bus
+# 	desc_tags[]: seat
+# 	desc_tags[]: low
+# 
+# 	anim_tags[]: bus
+# 	anim_tags[]: sitting
+# 
+# 	static_lod_index: 1
+# }
+
+#############
+# ---END--- #
+#############
+
+
+}

@@ -1,0 +1,37 @@
+SiiNunit
+{
+
+###########################################
+# ---MAGAZINE for for female traveller--- #
+###########################################
+
+mover_anim_props : mover_props.magazine1
+{
+	model: "/asset/character/props/prop_magazine_01.pmd"
+	bone_a: LfHand
+#	bone_b: RgHand
+	bone_offset_a: (0.0, 0.0, 0.0)
+#	bone_offset_b: (-0.08, -0.09, -0.01)
+	model_offset: (0.0, 0.0, 0.0)
+	model_rotation: (0.0, 0.0, 0.0)
+}
+
+mover_anim_props : mover_props.mobile1
+{
+	model: "/asset/character/props/prop_mobile_01.pmd"
+	bone_a: RgHand
+	bone_offset_a: (-0.13, -0.05, 0.03)
+#	bone_offset_a: (-0.126, -0.048, 0.033)	
+#	bone_offset_a: (-0.12584, -0.04747, 0.0334)
+#	model_offset: (-12.584, -4.747, 3.34)
+	model_offset: (0.0, 0.0, 0.0)
+	model_rotation: (26.023, 112.921, 12.088)
+#	model_rotation: (-12.088, 112.921, 26.023)
+#	model_rotation: (26.023, 112.921, -12.088)
+#	model_rotation: (112.921, 26.023, -12.088)
+#	model_offset: (-0.12584, -0.04747, 0.0334)
+#	model_rotation: (0.0, 0.0, 0.0)
+}
+
+
+}

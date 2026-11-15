@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : cam_pnt.man.lions_24.mirror
+{
+	name: "@@mirror_camera_painted@@"
+	price: 3750
+	unlock: 9
+
+	icon: "bus/man_lions_24/accessory/mirror/camera_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/mirror/camera_paint.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/mirror/camera_paint_int.pmd"
+
+	overrides[]: "/def/vehicle/bus/man.lions_24/accessory/int_display/digital.sii"
+
+	variant: default
+	look: default
+}
+}

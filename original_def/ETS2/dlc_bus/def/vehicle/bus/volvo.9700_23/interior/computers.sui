@@ -1,0 +1,4 @@
+dashboard_path:"/ui/dashboard/volvo_9700_23.sii"
+	dashboard_drawable_size: (1024, 512)
+	gps_path:"/ui/dashboard/volvo_9700_23_gps.sii"
+	gps_drawable_size: (1024, 512)

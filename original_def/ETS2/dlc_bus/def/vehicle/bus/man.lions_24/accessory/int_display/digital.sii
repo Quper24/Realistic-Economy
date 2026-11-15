@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_int_ui_data : digital.man.lions_24.int_display
+{
+	
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/int_display/digital.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/int_display/digital_int.pmd"
+
+	ui_path: "/ui/dashboard/man_lions_24_cam_mirrors.sii"
+	ui_drawable_texture_path: "/vehicle/bus/man_lions_24/accessory/int_display/cam_mirrors_ui.tobj"
+	ui_drawable_size: (512, 1024)
+
+	electric_type: vehicle_interior
+
+	variant: default
+	look: default
+}
+}

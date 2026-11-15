@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_pla.man.lions_24.f_mirror
+{
+	name: "@@mirror_standard_plastic@@"
+	price: 150
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/f_mirror/standard_plastic"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/f_mirror/standard_plastic.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/f_mirror/standard_plastic_int.pmd"
+
+	variant: default
+	look: default
+
+	suitable_for[]: "cam_pnt.man.lions_24.mirror"
+}
+}

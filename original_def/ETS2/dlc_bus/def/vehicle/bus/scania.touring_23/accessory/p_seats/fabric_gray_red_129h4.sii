@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : f_grrd_129h4.scania.touring_23.p_seats
+{
+	name: "@@p_seats_fabric_gray_red@@"
+	price: 15300
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/p_seats/seats_fabric_129h4_int_gray_red"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_129h4.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_fabric_129h4_int.pmd"
+
+	variant: default
+	look: gray_red
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

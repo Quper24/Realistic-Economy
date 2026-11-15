@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : bsc.scania.touring_23.r_logo
+{
+	name: "@@r_logo_basic@@"
+	price: 150
+	unlock: 12
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/r_logo/basic"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/r_logo/basic.pmd"
+}
+}

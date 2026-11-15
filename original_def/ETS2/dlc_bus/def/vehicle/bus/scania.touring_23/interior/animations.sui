@@ -1,0 +1,75 @@
+	generic_anim: "/vehicle/bus/scania_touring_23/interior/model/generic_anim.pma"
+
+	
+	wiper_anim: "/vehicle/bus/scania_touring_23/interior/model/wiper_anim.pma"
+	wiper_duration_and_delay[]: (1.8, 2.0)
+	wiper_duration_and_delay[]: (1.8, 0.0)
+	wiper_duration_and_delay[]: (1.0, 0.0)
+
+	
+	wheel_updown_anim: "/vehicle/bus/scania_touring_23/interior/model/wheel_updown_anim.pma"
+    wheel_updown_anim_default: 0.2
+	wheel_frontback_anim: "/vehicle/bus/scania_touring_23/interior/model/wheel_frontback_anim.pma"
+	wheel_frontback_anim_default: 0.2
+	
+	engine_start_anim: "/vehicle/bus/scania_touring_23/interior/model/engine_start_anim.pma"
+
+	retarder_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/retarder_stick_anim.pma"
+	auto_transmission_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/auto_transmission_stick_anim.pma"
+
+	light_horn_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/light_horn_stick_anim.pma"
+	high_beam_anim: "/vehicle/bus/scania_touring_23/interior/model/high_beam_anim.pma"
+	blinker_anim: "/vehicle/bus/scania_touring_23/interior/model/blinker_anim.pma"
+	blinker_delay: 0.5
+	blinker_duration: 0.36
+	wiper_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/wiper_stick_anim.pma"
+
+	entrance_doors_anim: "/vehicle/bus/scania_touring_23/interior/model/entrance_doors_anim.pma"
+
+	frontdoor_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/frontdoor_stick_anim.pma"
+	indicator_entrance_doors: "/vehicle/bus/scania_touring_23/interior/model/indicator_entrance_doors.pma"
+	
+	indicator_blind_spot_left: "/vehicle/bus/scania_touring_23/interior/model/indicator_blind_spot_left.pma"
+	indicator_blind_spot_right: "/vehicle/bus/scania_touring_23/interior/model/indicator_blind_spot_right.pma"
+	
+	lights_anim: "/vehicle/bus/scania_touring_23/interior/model/lights_anim.pma"
+	
+	parking_stick_electric_anim: "/vehicle/bus/scania_touring_23/interior/model/parking_stick_electric_anim.pma"
+	
+	flasher_4way_anim: "/vehicle/bus/scania_touring_23/interior/model/flasher_4way_anim.pma"
+	button_4way: "/vehicle/bus/scania_touring_23/interior/model/button_4way.pma"
+	
+	left_window_anim: "/vehicle/bus/scania_touring_23/interior/model/left_window_anim.pma"
+	left_window_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/left_window_stick_anim.pma"
+
+	windscreen_left_shade_anim: "/vehicle/bus/scania_touring_23/interior/model/windscreen_left_shade_anim.pma"
+	windscreen_right_shade_anim: "/vehicle/bus/scania_touring_23/interior/model/windscreen_right_shade_anim.pma"
+	windscreen_left_shade_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/windscreen_left_shade_stick_anim.pma"
+	windscreen_right_shade_stick_anim: "/vehicle/bus/scania_touring_23/interior/model/windscreen_right_shade_stick_anim.pma"
+	
+	indicator_generic: "/vehicle/bus/scania_touring_23/interior/model/indicator_generic.pma"
+	
+	tachometer_anim: "/vehicle/bus/scania_touring_23/interior/model/tachometer_anim.pma"
+	tachometer_anim_min: 0
+	tachometer_anim_max: 3000
+	speedometer_anim: "/vehicle/bus/scania_touring_23/interior/model/speedometer_anim.pma"
+	speedometer_anim_min: 0
+	speedometer_anim_max: 130
+	
+	button_left_blinker: "/vehicle/bus/scania_touring_23/interior/model/button_left_blinker.pma"
+	button_right_blinker: "/vehicle/bus/scania_touring_23/interior/model/button_right_blinker.pma"
+	
+	indicator_stop: "/vehicle/bus/scania_touring_23/interior/model/indicator_stop.pma"
+	button_high_beam_lights: "/vehicle/bus/scania_touring_23/interior/model/button_high_beam_lights.pma"
+	button_parking_brake: "/vehicle/bus/scania_touring_23/interior/model/button_parking_brake.pma"
+	indicator_warning: "/vehicle/bus/scania_touring_23/interior/model/indicator_warning.pma"
+	indicator_low_air_pressure: "/vehicle/bus/scania_touring_23/interior/model/indicator_low_air_pressure.pma"
+	indicator_retarder: "/vehicle/bus/scania_touring_23/interior/model/indicator_retarder.pma"
+
+	fuel_anim: "/vehicle/bus/scania_touring_23/interior/model/fuel_anim.pma"
+	fuel_anim_max: 1.0
+	button_low_fuel: "/vehicle/bus/scania_touring_23/interior/model/button_low_fuel.pma"
+
+	water_temp_anim: "/vehicle/bus/scania_touring_23/interior/model/water_temp_anim.pma"
+	water_temp_anim_min: 10
+	water_temp_anim_max: 130

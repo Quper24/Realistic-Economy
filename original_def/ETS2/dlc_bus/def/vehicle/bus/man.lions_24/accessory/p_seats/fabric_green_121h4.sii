@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : f_gn_121h4.man.lions_24.p_seats
+{
+	name: "@@p_seats_fabric_green@@"
+	price: 15900
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/p_seats/fabric_121h4_int_fabric_green"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/p_seats/seats_121h4.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/p_seats/fabric_121h4_int.pmd"
+
+	variant: default
+	look: fabric_green
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

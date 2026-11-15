@@ -10,7 +10,7 @@ country_data : country.data.latvia
 
 	pos: (49500, 0, -38000)
 
-	fuel_price: 2.0987
+	fuel_price: 2.0828
 
 	lights_mandatory: true
 	driving_tired_offence: true

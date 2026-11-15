@@ -1,0 +1,24 @@
+	name: "@@pj_knife_edge@@"
+	price: 19800
+	unlock: 16
+	base_color_locked: false
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.000000, 0.084376, 0.082291)
+	color_variant[]: (0.022178, 0.187821, 0.191215)
+	color_variant[]: (0.701074, 0.760495, 0.551987)
+	color_variant[]: (0.015996, 0.038210, 0.057805)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.450786, 0.450786, 0.450786)
+	color_variant[]: (0.930111, 0.171454, 0.043741)
+	color_variant[]: (0.004391, 0.097587, 0.238383)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.000000, 0.467762, 1.000000)
+	icon: "bus/upgrade/paintjob/shared/lines"
+	mask_b_color: (0.000000, 0.063017, 0.327778)
+	mask_b_locked: false
+	mask_g_color: (0.991068, 0.871335, 0.423247)
+	mask_g_locked: false
+	mask_r_color: (0.938652, 0.617180, 0.001821)
+	mask_r_locked: false
+	part_type: "aftermarket"

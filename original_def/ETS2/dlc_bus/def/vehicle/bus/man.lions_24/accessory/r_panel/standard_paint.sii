@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.man.lions_24.r_panel
+{
+	name: "@@r_panel_standard_painted@@"
+	price: 1480
+	unlock: 7
+
+	icon: "bus/man_lions_24/accessory/r_panel/standard_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_panel/standard.pmd"
+
+	variant: default
+	look: default
+}
+}

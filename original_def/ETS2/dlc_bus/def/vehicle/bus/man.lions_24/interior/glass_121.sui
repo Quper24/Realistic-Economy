@@ -1,0 +1,112 @@
+glass_pane_data : .man.lions_24.pane.front
+{
+	locator: f_glasspane
+	size: (2.47640, 1.65788)
+	edge_angle: 20
+	depth_range: 0.31123
+	wipers[]: .man.lions_24.pane.wiper1
+	wipers[]: .man.lions_24.pane.wiper2
+
+	depth_texture: "/vehicle/bus/man_lions_24/interior/f_glasspane_depth.tobj"
+}
+
+wiper_data : .man.lions_24.pane.wiper1
+{
+	center_bone: wiper_l_tip
+	length: 1.0
+}
+
+wiper_data : .man.lions_24.pane.wiper2
+{
+	center_bone: wiper_r_tip
+	length: 1.0
+}
+
+glass_pane_data : .man.lions_24.pane.l_st_w
+{
+	locator: l_st_w
+	size: (0.82716, 1.34160)
+
+	mask_texture: "/vehicle/bus/man_lions_24/interior/l_st_w_mask.tobj"
+
+}
+
+glass_pane_data : .man.lions_24.pane.l_op_w
+{
+	locator: l_op_w
+	size: (0.58354, 0.81398)
+
+	openable_window_bone: l_wnd
+	mask_texture: "/vehicle/bus/man_lions_24/interior/l_op_w_mask.tobj"
+}
+
+glass_pane_data : .man.lions_24.pane.r_bot
+{
+	locator: r_bot
+	size: (0.64605, 1.61406)
+
+	openable_window_bone: fd_higev1
+	mask_texture: "/vehicle/bus/man_lions_24/interior/r_bot_mask.tobj"
+}
+
+glass_pane_data : .man.lions_24.pane.r_top
+{
+	locator: r_top
+	size: (0.66, 0.34)
+}
+
+glass_pane_data : .man.lions_24.pane.r_passide1
+{
+	locator: r_passide1
+	size: (0.91, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.r_passide2
+{
+	locator: r_passide2
+	size: (3.63, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.r_passide3
+{
+	locator: r_passide3
+	size: (7.56, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.l_passide1
+{
+	locator: l_passide1
+	size: (1.0, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.l_passide2
+{
+	locator: l_passide2
+	size: (3.97, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.l_passide3
+{
+	locator: l_passide3
+	size: (7.56, 1.74)
+}
+
+glass_pane_data : .man.lions_24.pane.top_share
+{
+	locator: top_share
+	size: (0.58, 0.92)
+}
+
+glass_pane_data : .man.lions_24.pane.rear_121
+{
+	locator: rear_121
+	size: (1.62, 0.98)
+}
+
+glass_pane_data : .man.lions_24.pane.top_121
+{
+	locator: top_121
+	size: (0.58, 0.92)
+}
+
+

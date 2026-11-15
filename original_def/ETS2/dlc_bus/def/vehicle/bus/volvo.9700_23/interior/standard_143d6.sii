@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_interior_data	: std_143d6.volvo.9700_23.interior
+{
+	name: "@@interior_standard@@"
+	price: 82000
+	unlock: 0
+	icon: "bus/volvo_9700_23/interior/model/standard_143d6_int"
+	part_type: factory
+
+	model: "/vehicle/bus/volvo_9700_23/interior/model/standard_143d6_int.pmd"
+	collision: "/vehicle/bus/volvo_9700_23/interior/model/standard_143d6_int.pmc"
+
+	animated_model: "/vehicle/bus/volvo_9700_23/interior/model/anim.pmd"
+
+	look: Default
+	variant: Default
+
+	speed_limiter_value: 100
+
+@include "animations.sui"
+@include "computers.sui"
+
+	ext_model: "/vehicle/bus/volvo_9700_23/interior/model/standard_143d6.pmd"
+	ext_variant: Default
+	ext_look: Default
+
+	glass_panes[]: .volvo.9700_23.pane.front
+	glass_panes[]: .volvo.9700_23.pane.drv_window
+	glass_panes[]: .volvo.9700_23.pane.drv_w_nm
+	glass_panes[]: .volvo.9700_23.pane.door
+	glass_panes[]: .volvo.9700_23.pane.stairs
+	glass_panes[]: .volvo.9700_23.pane.bdrv
+	glass_panes[]: .volvo.9700_23.pane.r_side
+
+	suitable_for[]: "143d6.volvo.9700_23.cabin"
+
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/carpet/standard_gray_143d6.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/codrv_seat/standard_black_crew_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/curtains/fabric_brown_143d6.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/int_display/digital.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/intlight_bgr/ambient_blue_143d6.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/p_seats/leather_stripes_black_143d6.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/rv_mirror/standard.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/steering_w/standard.sii"
+
+@include "dashboard_color.sui"
+@include "sound.sui"
+@include "sound_effects.sui"
+@include "seat.sui"
+@include "int_shadow_143d6.sui"
+}
+@include "glass.sui"
+
+@include "sound_effects_units.sui"
+}

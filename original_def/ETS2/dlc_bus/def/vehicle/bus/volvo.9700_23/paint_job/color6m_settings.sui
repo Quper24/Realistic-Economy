@@ -1,0 +1,13 @@
+	name: "@@pj_olive_gray_metallic@@"
+	price: 14800
+	unlock: 0
+	base_color: (0.168270, 0.167670, 0.162680)
+	flake_clearcoat_rolloff: 4.500000
+	flake_color: (0.423270, 0.345840, 0.232170)
+	flake_density: 0.710000
+	flake_uvscale: 105.000000
+	flip_color: (0.046670, 0.041460, 0.027770)
+	flip_strength: 1.200000
+	flipflake: true
+	part_type: "factory"
+	stock: true

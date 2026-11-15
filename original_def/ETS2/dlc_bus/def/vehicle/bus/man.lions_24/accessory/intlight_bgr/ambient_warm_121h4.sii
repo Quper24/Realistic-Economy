@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : amb_wa_121h4.man.lions_24.intlight_bgr
+{
+	name: "@@intlight_bgr_warm@@"
+	price: 720
+	unlock: 8
+	interior_model: "/vehicle/bus/man_lions_24/accessory/intlight_bgr/ambient_121h4_int.pmd"
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/intlight_bgr/ambient_121h4.pmd"
+	icon: "bus/man_lions_24/accessory/intlight_bgr/ambient_121h4_int_intl_warm"
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	variant: warm
+	look: intl_warm
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

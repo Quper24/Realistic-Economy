@@ -1,0 +1,26 @@
+SiiNunit
+{
+accessory_addon_int_ui_data : cam_pla.man.lions_24.f_mirror
+{
+	name: "@@mirror_camera_plastic@@"
+	price: 500
+	unlock: 9
+
+	icon: "bus/man_lions_24/accessory/f_mirror/camera_plastic"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/f_mirror/camera_plastic.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/f_mirror/camera_plastic_int.pmd"
+
+	electric_type: vehicle_interior
+
+	ui_path: "/ui/dashboard/man_lions_24_front_cam_mirror.sii"
+	ui_drawable_texture_path: "/vehicle/bus/man_lions_24/accessory/f_mirror/front_cam_mirrors_ui.tobj"
+	ui_drawable_size: (512, 1024)
+
+	variant: default
+	look: default
+
+	suitable_for[]: "cam_pnt.man.lions_24.mirror"
+}
+}

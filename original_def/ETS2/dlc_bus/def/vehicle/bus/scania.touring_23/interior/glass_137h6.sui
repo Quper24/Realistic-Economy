@@ -1,0 +1,88 @@
+glass_pane_data : .scania.touring_23.pane.f_head_w
+{
+	locator: f_head_w
+	size: (2.47031, 1.84660)
+	edge_angle: 50
+	wipers[]: .scania.touring_23.pane.wiper1
+	wipers[]: .scania.touring_23.pane.wiper2
+
+	depth_texture: "/vehicle/bus/scania_touring_23/interior/f_head_w_depth.tobj"
+	mask_texture: "/vehicle/bus/scania_touring_23/interior/f_head_w_mask.tobj"
+	depth_range: 0.39321
+}
+wiper_data : .scania.touring_23.pane.wiper1
+{
+	center_bone: wiper_l_tip
+	length: 1.0
+}
+wiper_data : .scania.touring_23.pane.wiper2
+{
+	center_bone: wiper_r_tip
+	length: 1.0
+}
+glass_pane_data : .scania.touring_23.pane.l_st_w
+{
+	locator: l_st_w
+	size: (0.75000, 0.96800)
+
+	mask_texture: "/vehicle/bus/scania_touring_23/interior/l_st_w_mask.tobj"
+}
+glass_pane_data : .scania.touring_23.pane.l_op_w
+{
+	locator: l_op_w
+	size: (0.46366, 0.52879)
+
+	openable_window_bone: l_wnd
+	mask_texture: "/vehicle/bus/scania_touring_23/interior/l_op_w_mask.tobj"
+}
+glass_pane_data : .scania.touring_23.pane.r_top
+{
+	locator: r_top
+	size: (0.64, 0.84)
+
+	openable_window_bone: fd_2
+	mask_texture: "/vehicle/bus/scania_touring_23/interior/r_top_mask.tobj"
+}
+glass_pane_data : .scania.touring_23.pane.r_bot
+{
+	locator: r_bot
+	size: (0.64, 0.27)
+
+	openable_window_bone: fd_2
+	mask_texture: "/vehicle/bus/scania_touring_23/interior/r_bot_mask.tobj"
+}
+glass_pane_data : .scania.touring_23.pane.r_side_1
+{
+	locator: r_side_1
+	size: (1.6, 1.43)
+}
+glass_pane_data : .scania.touring_23.pane.r_side_2
+{
+	locator: r_side_2
+	size: (3.4, 1.12)
+}
+glass_pane_data : .scania.touring_23.pane.r_side_6x2
+{
+	locator: r_side_6x2
+	size: (6.8, 1.12)
+}
+glass_pane_data : .scania.touring_23.pane.l_side_1
+{
+	locator: l_side_1
+	size: (1.6, 1.43)
+}
+glass_pane_data : .scania.touring_23.pane.l_side_2
+{
+	locator: l_side_2
+	size: (3.4, 1.12)
+}
+glass_pane_data : .scania.touring_23.pane.l_side_6x2
+{
+	locator: l_side_6x2
+	size: (6.8, 1.12)
+}
+glass_pane_data : .scania.touring_23.pane.rear_6x2
+{
+	locator: rear_6x2
+	size: (1.8, 0.815)
+}

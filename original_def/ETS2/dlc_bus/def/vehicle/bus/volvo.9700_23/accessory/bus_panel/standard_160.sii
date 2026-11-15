@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_bus_panel_data : std_160.volvo.9700_23.bus_panel
+{
+	name: "@@buspanel_standard@@"
+	price: 3200
+	unlock: 0
+	part_type: factory
+	
+	icon: "bus/volvo_9700_23/accessory/bus_panel/panel_160"
+
+	electric_type: vehicle_ignition
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/bus_panel/panel_160.pmd"
+}
+}

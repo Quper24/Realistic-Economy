@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_data : amb_wa_129h4.scania.touring_23.intlight_bgr
+{
+	name: "@@intlight_bgr_warm@@"
+	price: 800
+	unlock: 5
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	icon: "bus/scania_touring_23/accessory/intlight_bgr/ambient_129h4_int_intl_warm"
+
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/intlight_bgr/ambient_129h4_int.pmd"
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/intlight_bgr/ambient_129h4.pmd"
+
+	variant: warm
+	look: intl_warm
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

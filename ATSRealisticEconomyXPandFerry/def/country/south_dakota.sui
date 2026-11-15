@@ -10,8 +10,8 @@ country_data : country.data.south_dakota
 
 	pos: (-16000, 0, -31000)
 
-	fuel_price: 1.554626	# 1 liter = 0.264172052 US gallons
-	petrol_price: 1.041525
+	fuel_price: 1.478043	# 1 liter = 0.264172052 US gallons
+	petrol_price: 0.984279
 
 	lights_mandatory: false
 	imperial_units: true

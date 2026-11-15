@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.man.lions_24.f_wnd_frame
+{
+	name: "@@f_wnd_frame_standard_painted@@"
+	price: 920
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/f_wnd_frame/standard_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/f_wnd_frame/standard_paint.pmd"
+
+	variant: default
+	look: default
+}
+}

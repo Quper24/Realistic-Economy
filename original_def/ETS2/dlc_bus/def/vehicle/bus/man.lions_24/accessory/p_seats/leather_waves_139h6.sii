@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : l_wave_139h6.man.lions_24.p_seats
+{
+	name: "@@p_seats_leather_waves@@"
+	price: 48800
+	unlock: 10
+
+	icon: "bus/man_lions_24/accessory/p_seats/leather_121h4_int_leath_waves"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/p_seats/seats_139h6.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/p_seats/leather_139h6_int.pmd"
+
+	variant: default
+	look: leath_waves
+
+	suitable_for[]: "139h6.man.lions_24.cabin"
+}
+}

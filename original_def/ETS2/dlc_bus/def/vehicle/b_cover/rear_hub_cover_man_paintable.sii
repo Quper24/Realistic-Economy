@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_rim_data : man_pnt.bcover
+{
+	name: "@@rcover_man_painted@@"
+	price: 1875
+	unlock: 7
+	icon: "bus/upgrade/wheel/cover/hub_cover_man_paintable"
+	part_type: aftermarket
+
+	model: "/vehicle/bus/upgrade/wheel/cover/rear_hub_cover.pmd"
+
+	paintable: true
+
+	suitable_for[]: "*.man.*.chassis"
+}
+}

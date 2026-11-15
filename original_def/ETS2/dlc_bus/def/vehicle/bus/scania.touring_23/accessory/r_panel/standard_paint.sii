@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.scania.touring_23.r_panel
+{
+	name: "@@r_panel_standard_painted@@"
+	price: 1140
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/r_panel/standard_paint"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/r_panel/standard_paint.pmd"
+}
+}

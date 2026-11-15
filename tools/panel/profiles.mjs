@@ -4,8 +4,10 @@ import { join } from 'node:path';
 import { definitionChange } from './definitions.mjs';
 
 const defaults = {
-  light: { agency: 1.2, freight: 1.25, fixed: 1.15, garage: 0.8, abandoned: 0.75, roadTrip: 1.2, police: 0.75 },
-  hard: { agency: 0.85, freight: 0.8, fixed: 0.9, garage: 1.25, abandoned: 1.25, roadTrip: 0.85, police: 1.25 }
+  light: { agency: 1.2, freight: 1.25, fixed: 1.15, garage: 0.8, abandoned: 0.75, roadTrip: 1.2, police: 0.75,
+    coachPay: 1.2, coachFine: 0.8 },
+  hard: { agency: 0.85, freight: 0.8, fixed: 0.9, garage: 1.25, abandoned: 1.25, roadTrip: 0.85, police: 1.25,
+    coachPay: 0.8, coachFine: 1.2 }
 };
 const groups = [
   ['agency', 'Ставка агентств', ['driver_revenue_coef_per_km']],
@@ -13,6 +15,8 @@ const groups = [
   ['fixed', 'Фиксированная часть грузового заказа', ['fixed_revenue']],
   ['garage', 'Покупка и улучшение гаражей', ['price_small_garage', 'price_garage_upgrade']],
   ['abandoned', 'Штраф за отказ от грузового заказа', ['abandoned_job_fine']],
+  ['coachPay', 'Coaches · оплата рейса', ['coach_fixed_revenue', 'coach_revenue_per_km']],
+  ['coachFine', 'Coaches · штраф за отказ', ['coach_abandoned_job_fine']],
   ['roadTrip', 'Выплаты Road Trip', ['quick_job_revenue_fixed', 'quick_job_revenue_coef_per_km',
     'dispatch_job_revenue_fixed', 'dispatch_job_revenue_coef_per_km']]
 ];
@@ -28,8 +32,8 @@ export function profileGroups(economy, profile, saved) {
   const settings = groups.flatMap(([key, label, keys]) => {
     const fields = economy.fields.filter(field => keys.includes(field.key));
     if (!fields.length) return [];
-    const parameters = fields.map(({ file, key, label, value, original, monetary, effect, observation }) =>
-      ({ file, key, label, value, original, integer: monetary, effect, observation }));
+    const parameters = fields.map(({ file, key, siiKey, label, value, original, monetary, kind, effect, observation }) =>
+      ({ file, key: siiKey ?? key, label, value, original, monetary, kind, integer: monetary && !kind, effect, observation }));
     return [{ key, label, factor: saved?.factors[key] ?? defaults[profile][key], parameters }];
   });
   if (economy.mod.currency === 'EUR' || economy.mod.currency === 'USD') {
@@ -79,11 +83,12 @@ export function profileDraft(economy, request, replaceField, metadata) {
       ? economy.profileGroups.find(group => group.key === 'police')?.parameters ?? []
       : economy.fields.filter(field => field.file === file);
     for (const field of reportFields) {
-      if (file === police && !previous.includes(field.key)) continue;
+      const key = field.siiKey ?? field.key;
+      if (!previous.includes(key)) continue;
       let next;
-      replaceField(after, field.key, raw => { next = raw; return raw; });
-      rest = replaceField(rest, field.key, raw => {
-        if (raw !== next) changes.push({ file, key: field.key, before: raw, after: next });
+      replaceField(after, key, raw => { next = raw; return raw; });
+      rest = replaceField(rest, key, raw => {
+        if (raw !== next) changes.push({ file, key, before: raw, after: next });
         return next;
       });
     }

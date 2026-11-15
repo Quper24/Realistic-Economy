@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : std_chr_glo.man.lions_24.f_intake_bar
+{
+	name: "@@f_intake_bar_standard_chromed_glossy@@"
+	price: 1150
+	unlock: 0
+	icon: "bus/man_lions_24/accessory/f_intake_bar/standard_chrome_glossy"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/f_intake_bar/standard_chrome_plasticglossy.pmd"
+}
+}

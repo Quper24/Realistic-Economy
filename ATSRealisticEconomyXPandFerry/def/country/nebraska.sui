@@ -10,8 +10,8 @@ country_data : country.data.nebraska
 
 	pos: (-15000, 0, -15000)
 
-	fuel_price: 1.577926	# 1 liter = 0.264172052 US gallons
-	petrol_price: 1.06501
+	fuel_price: 1.509981	# 1 liter = 0.264172052 US gallons
+	petrol_price: 0.990302
 
 	lights_mandatory: false
 	imperial_units: true

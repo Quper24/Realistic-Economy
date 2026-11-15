@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : l_or_137h6.scania.touring_23.p_seats
+{
+	name: "@@p_seats_leather_orange@@"
+	price: 47200
+	unlock: 10
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/p_seats/seats_leather_137h6_int_orange"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_137h6.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_leather_137h6_int.pmd"
+
+	variant: default
+	look: orange
+
+	suitable_for[]: "137h6.scania.touring_23.cabin"
+}
+}

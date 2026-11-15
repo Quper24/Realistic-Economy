@@ -1,0 +1,12 @@
+	name: "@@pj_aurora_blue@@"
+	price: 6000
+	unlock: 0
+	base_color: (0.022178, 0.093059, 0.234551)
+	flake_clearcoat_rolloff: 4.500000
+	flake_color: (1.000000, 1.000000, 1.000000)
+	flake_density: 0.710000
+	flake_uvscale: 256.000000
+	flip_color: (0.361288, 0.366253, 0.386429)
+	flip_strength: 0.700000
+	part_type: "factory"
+	stock: true

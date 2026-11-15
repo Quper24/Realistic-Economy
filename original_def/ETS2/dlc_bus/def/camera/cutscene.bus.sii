@@ -1,0 +1,599 @@
+SiiNunit
+{
+# For modders: Please do not modify this file if you want to add a new entry. Create in
+# this directory a new file "<base_name>.<idofyourmod>.sii" where <base_name> is name of
+# base file without the extension (e.g. "city" for "/def/city.sii") and <idofyourmod> is
+# some string which is unlikely to conflict with other mod.
+#
+# Warning: Even if the units are specified in more than one source file, they share the
+# same namespace so suffixes or prefixes should be used to avoid conflicts.
+
+# NOTE: PLEASE DON'T CHANGE CUTSCENE NAMES !!!!
+
+
+cutscene_data: cutscene.bus_01_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 01 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_01_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 01 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_01_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 01 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_01_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 01 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_01_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_01_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 01 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_01_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_02_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 02 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_02_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_02_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 02 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_02_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_02_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 02 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_02_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_02_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 02 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_02_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_02_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 02 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_02_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_03_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 03 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_03_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_03_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 03 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_03_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_03_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 03 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_03_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_03_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 03 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_03_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_03_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 03 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_03_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_04_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 04 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_04_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_04_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 04 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_04_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_04_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 04 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_04_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_04_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 04 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_04_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_04_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 04 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_04_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_05_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 05 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_05_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_05_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 05 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_05_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_05_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 05 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_05_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_05_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 05 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_05_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_05_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 05 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_05_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_06_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 06 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_06_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_06_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 06 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_06_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_06_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 06 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_06_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_06_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 06 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_06_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_06_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station 06 - Scene final_03"
+	objects_path: "/map/scenes/bus/bus_06_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_01b_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station blke 01 - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_01_blke_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01b_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station blke 01 - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_01_blke_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01b_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station blke 01 - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_01_blke_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_01b_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station blke 01 - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_01_blke_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_01b_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus station blke 01 - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_01_blke_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+#########################################
+
+cutscene_data: cutscene.bus_c_i01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene inter_01"
+	objects_path: "/map/scenes/bus/bus_c_scene_i_01.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_c_i02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene inter_02"
+	objects_path: "/map/scenes/bus/bus_c_scene_i_02.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_c_i03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene inter_03"
+	objects_path: "/map/scenes/bus/bus_c_scene_i_03.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+### new special safe cutscene for Kain ###
+cutscene_data: cutscene.bus_c_i04
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene inter_04"
+	objects_path: "/map/scenes/bus/bus_c_scene_i_04.sbd"
+
+	# load_condition: condition.bus_stop.generic
+}
+
+cutscene_data: cutscene.bus_c_f01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+
+	name: "[bus] Bus custom - Scene final_01"
+	objects_path: "/map/scenes/bus/bus_c_scene_f_01.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+cutscene_data: cutscene.bus_c_f02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene final_02"
+	objects_path: "/map/scenes/bus/bus_c_scene_f_02.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+### new special safe cutscene for Kain ###
+cutscene_data: cutscene.bus_c_f03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Bus custom - Scene final_03"
+	objects_path: "/map/scenes/bus/bus_c_scene_f_03.sbd"
+
+	# load_condition: condition.bus_stop.final
+}
+
+### 5 tourist job scenes without people ###
+
+cutscene_data: cutscene.bus_t_01
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Tourist job - Scene_01"
+	objects_path: "/map/scenes/bus/bus_c_scene_tourist_01.sbd"
+}
+
+cutscene_data: cutscene.bus_t_02
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Tourist job - Scene_02"
+	objects_path: "/map/scenes/bus/bus_c_scene_tourist_02.sbd"
+}
+
+cutscene_data: cutscene.bus_t_03
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Tourist job - Scene_03"
+	objects_path: "/map/scenes/bus/bus_c_scene_tourist_03.sbd"
+}
+
+cutscene_data: cutscene.bus_t_04
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Tourist job - Scene_04"
+	objects_path: "/map/scenes/bus/bus_c_scene_tourist_04.sbd"
+}
+
+cutscene_data: cutscene.bus_t_05
+{
+	# actions for debug preview in editor:
+	# actions_path: "/def/camera/bus/debug_actions.sii"
+
+	name: "[bus] Tourist job - Scene_05"
+	objects_path: "/map/scenes/bus/bus_c_scene_tourist_05.sbd"
+}
+
+###------------------------------------------------------------###
+
+cutscene_data: cutscene.bus_st_def
+{
+	cinematic_camera_path: "/def/camera/bus/bus_cinematic.sii"
+	actions_path: "/def/camera/bus/bus_stop.sii"
+	# duration: 30
+}
+
+cutscene_data: cutscene.bus_st_01_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_01_bus_01.sbd"
+	# duration: 30
+}
+
+cutscene_data: cutscene.bus_st_02_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_02_bus_01.sbd"
+	# duration: 30
+}
+
+cutscene_data: cutscene.bus_st_03_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_03_bus_01.sbd"
+}
+
+cutscene_data: cutscene.bus_st_04_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_04_bus_01.sbd"
+}
+
+cutscene_data: cutscene.bus_st_05_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_05_bus_01.sbd"
+}
+
+cutscene_data: cutscene.bus_st_06_01
+{
+	actions_path: "/def/camera/bus/play_inner_cutscene.sii"
+	objects_path: "/map/scenes/bus/bus_station_06_bus_01.sbd"
+}
+
+cutscene_data: cutscene.rt_poi
+{
+	#name: "[roadtrip] Point of interest"
+#
+	#cinematic_camera_path: "/def/camera/roadtrip/poi_cinematic.sii"
+	#actions_path: "/def/camera/roadtrip/poi_actions.sii"
+#
+	#looped: true
+}
+
+
+}
+

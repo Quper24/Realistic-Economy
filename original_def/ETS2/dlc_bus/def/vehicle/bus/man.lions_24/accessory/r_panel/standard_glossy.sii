@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_glo.man.lions_24.r_panel
+{
+	name: "@@r_panel_standard_glossy@@"
+	price: 1060
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/r_panel/standard_paint_black"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_panel/standard.pmd"
+
+	variant: default
+	look: black
+}
+}

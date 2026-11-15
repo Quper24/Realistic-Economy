@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_rim_data : man.acover
+{
+	name: "@@fcover_man_chromed@@"
+	price: 750
+	unlock: 0
+
+	icon: "bus/upgrade/wheel/cover/front_hub_cover_man_chrome"
+	part_type: aftermarket
+
+	model: "/vehicle/bus/upgrade/wheel/cover/front_hub_cover_man_chrome.pmd"
+
+	paintable: false
+
+	suitable_for[]: "*.man.*.chassis"
+}
+}

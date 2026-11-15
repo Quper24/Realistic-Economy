@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_chassis_data : .chassis.scania.touring_23.hd_129_4x2
+{
+
+	model: "/vehicle/bus/scania_touring_23/ai/scania_touring_23_hd_129_4x2.pmd"
+	lods[]: "/vehicle/bus/scania_touring_23/ai/scania_touring_23_hd_129_4x2_lod1.pmd"
+	lods[]: "/vehicle/bus/scania_touring_23/ai/scania_touring_23_hd_129_4x2_lod2.pmd"
+	lods[]: "/vehicle/bus/scania_touring_23/ai/scania_touring_23_hd_129_4x2_lod3.pmd"
+	collision: "/vehicle/bus/scania_touring_23/ai/scania_touring_23_hd_129_4x2.pmc"
+	variant: parked
+	look: default
+
+	extended_shadow_texture: "/vehicle/bus/scania_touring_23/ui_shadow_129_4x2.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+
+}
+}

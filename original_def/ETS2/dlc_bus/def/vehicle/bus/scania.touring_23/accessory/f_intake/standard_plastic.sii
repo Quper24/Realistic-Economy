@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_pla.scania.touring_23.f_intake
+{
+	name: "@@f_intake_standard_plastic@@"
+	price: 320
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/f_intake/standard_plastic"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/f_intake/standard_plastic.pmd"
+}
+}

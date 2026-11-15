@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : l_bk_129h4.scania.touring_23.p_seats
+{
+	name: "@@p_seats_leather_black@@"
+	price: 40800
+	unlock: 10
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/p_seats/seats_leather_129h4_int_black"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_129h4.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/p_seats/seats_leather_129h4_int.pmd"
+
+	variant: default
+	look: black
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

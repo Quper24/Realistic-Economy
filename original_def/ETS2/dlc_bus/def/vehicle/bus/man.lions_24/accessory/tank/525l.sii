@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_tank_data : 525l.man.lions_24.tank
+{
+	name: "@@tank_525_l@@"
+	price: 1300
+	unlock: 7
+	icon: "bus/man_lions_24/accessory/tank/tank_525l"
+	part_type: factory
+
+	exterior_model: "/vehicle/share/models/accessory/generic/empty.pmd"
+
+	fuel_tank_size: 525.0
+}
+}

@@ -1,0 +1,99 @@
+traffic_vehicle : traffic.scania.touring_23.hd_129_4x2.parked
+{
+	accessories[]: .scania.touring_23.hd_129_4x2.parked.chassis
+	accessories[]: .scania.touring_23.hd_129_4x2.parked.fwheel
+	accessories[]: .scania.touring_23.hd_129_4x2.parked.rwheel
+
+	max_speed: 100
+
+	vehicle_mass: 19700
+	engine_power: 336
+
+	sound_move[]: "/sound/traffic/bus_1.soundref"
+	sound_horn[]: "/sound/traffic/bus_horn_1.soundref"
+
+	#color from upgrade shop
+	color[]: (0.8148, 0.7991, 0.7379) #Ivory White
+	color[]: (0.0343, 0.0225, 0.0143) #Coffee Brown
+	color[]: (0.4125, 0.2226, 0.0153) #Savanna Yellow
+	color[]: (0.0176, 0.1470, 0.0762) #Eucalyptus Green
+	color[]: (0.4435, 0.0948, 0.0069) #Amber Orange
+
+	color[]: (0.300544, 0.018500, 0.018500) #Blue Ocean
+	color[]: (0.4125, 0.2226, 0.0153) #Cardinal Red
+	color[]: (0.052861, 0.052861, 0.052861) #Pure Black
+	color[]: (0.514918, 0.491021, 0.462077) #Urban Grey
+	color[]: (0.401978, 0.571125, 1.000000) #Scandinavian Blue
+
+	tags[]: coach
+	
+@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .scania.touring_23.hd_129_4x2.parked.chassis
+{
+	data_path: "/def/vehicle/ai/bus/scania.touring_23/scania_touring_23_hd_129_4x2_parked.sii"
+}
+vehicle_wheel_accessory: .scania.touring_23.hd_129_4x2.parked.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .scania.touring_23.hd_129_4x2.parked.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/r_wheel/steel.sii"
+}
+
+traffic_vehicle : traffic.scania.touring_23.hd_137_6x24.parked
+{
+	accessories[]: .scania.touring_23.hd_137_6x24.parked.chassis
+	accessories[]: .scania.touring_23.hd_137_6x24.parked.fwheel
+	accessories[]: .scania.touring_23.hd_137_6x24.parked.rwheel
+	accessories[]: .scania.touring_23.hd_137_6x24.parked.fwheel2
+
+	max_speed: 100
+
+	vehicle_mass: 22500
+	engine_power: 336
+
+	sound_move[]: "/sound/traffic/bus_1.soundref"
+	sound_horn[]: "/sound/traffic/bus_horn_1.soundref"
+
+	#color from upgrade shop
+	color[]: (0.8148, 0.7991, 0.7379) #Ivory White
+	color[]: (0.0343, 0.0225, 0.0143) #Coffee Brown
+	color[]: (0.4125, 0.2226, 0.0153) #Savanna Yellow
+	color[]: (0.0176, 0.1470, 0.0762) #Eucalyptus Green
+	color[]: (0.4435, 0.0948, 0.0069) #Amber Orange
+
+	color[]: (0.300544, 0.018500, 0.018500) #Blue Ocean
+	color[]: (0.4125, 0.2226, 0.0153) #Cardinal Red
+	color[]: (0.052861, 0.052861, 0.052861) #Pure Black
+	color[]: (0.514918, 0.491021, 0.462077) #Urban Grey
+	color[]: (0.401978, 0.571125, 1.000000) #Scandinavian Blue
+
+	tags[]: coach
+	
+@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .scania.touring_23.hd_137_6x24.parked.chassis
+{
+	data_path: "/def/vehicle/ai/bus/scania.touring_23/scania_touring_23_hd_137_6x24_parked.sii"
+}
+vehicle_wheel_accessory: .scania.touring_23.hd_137_6x24.parked.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .scania.touring_23.hd_137_6x24.parked.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/r_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .scania.touring_23.hd_137_6x24.parked.fwheel2
+{
+	offset: 2
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}

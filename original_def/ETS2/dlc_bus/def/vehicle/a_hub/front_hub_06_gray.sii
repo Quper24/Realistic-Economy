@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_rim_data : 6_gray.ahub
+{
+	name: "@@fhub_absolute_fury@@"
+	price: 945
+	unlock: 27
+	icon: "hub/front_hub_06_gray"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/hub/front_hub_06_gray.pmd"
+	
+
+}
+}

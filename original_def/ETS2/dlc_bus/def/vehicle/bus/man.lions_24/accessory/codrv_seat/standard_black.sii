@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_bk.man.lions_24.codrv_seat
+{
+	name: "@@codrv_seat_standard_black@@"
+	price: 2200
+	unlock: 0
+	icon: "bus/man_lions_24/accessory/codrv_seat/standard_int"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/codrv_seat/standard.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/codrv_seat/standard_int.pmd"
+
+	variant: default
+	look: default
+}
+}

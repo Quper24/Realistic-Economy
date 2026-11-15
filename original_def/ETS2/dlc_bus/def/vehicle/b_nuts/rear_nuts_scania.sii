@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_rim_data : scania.bnuts
+{
+	name: "@@rnuts_scania@@"
+	price: 380
+	unlock: 0
+	model: "/vehicle/bus/upgrade/wheel/nuts/rear_nuts_scania.pmd"
+	icon: "bus/upgrade/wheel/nuts/rear_nuts_scania"
+	part_type: aftermarket
+	
+	suitable_for[]: "*.scania.*.chassis"
+}
+}

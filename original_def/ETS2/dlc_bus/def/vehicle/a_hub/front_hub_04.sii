@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_rim_data : 4.ahub
+{
+	name: "@@fhub_vanity@@"
+	price: 825
+	unlock: 12
+	icon: "hub/front_hub_04"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/hub/front_hub_04.pmd"
+	# mercedes
+	
+	
+}
+}

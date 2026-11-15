@@ -1,0 +1,19 @@
+SiiNunit
+{
+ferry_connection : conn.seydisfjodur.alesund {
+	price: 4575
+	price_bus: 3660
+	time: 3480
+	distance: 1050
+
+	connection_positions[0]: (-13407092, 0, -25127765)
+	connection_positions[1]: (-13201197, 0, -25153624)
+	connection_positions[2]: (-2335281, 0, -17070704)
+	connection_positions[3]: (-2110784, 0, -17134625)
+
+	connection_directions[0]: (0.805964, -0.000000, -0.591964)
+	connection_directions[1]: (0.802347, -0.000085, 0.596859)
+	connection_directions[2]: (0.802346, -0.000085, 0.596859)
+	connection_directions[3]: (0.465873, -0.000000, -0.884851)
+}
+}

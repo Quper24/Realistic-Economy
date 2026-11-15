@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_gr_139h6.man.lions_24.carpet
+{
+	name: "@@carpet_standard_gray@@"
+	price: 2520
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/man_lions_24/accessory/carpet/flooring_121h4_int_carpet_gray"
+
+	interior_model: "/vehicle/bus/man_lions_24/accessory/carpet/flooring_139h6_int.pmd"
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/carpet/flooring_139h6.pmd"
+
+	variant: default
+	look: carpet_gray
+
+	suitable_for[]: "139h6.man.lions_24.cabin"
+}
+}

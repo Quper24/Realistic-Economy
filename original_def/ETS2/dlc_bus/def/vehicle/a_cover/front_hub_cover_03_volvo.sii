@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_rim_data : 3_volvo.acover
+{
+	name: "@@fcover_volvo_pacific@@"
+	price: 750
+	unlock: 15
+	icon: "cover/front_hub_cover_03_volvo"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/cover/front_hub_cover_03.pmd"
+	look: "volvo"
+	
+	suitable_for[]: "*.volvo.*.chassis"
+}
+}

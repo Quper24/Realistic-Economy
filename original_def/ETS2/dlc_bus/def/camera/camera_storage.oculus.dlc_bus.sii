@@ -1,0 +1,15 @@
+SiiNunit
+{
+# For modders: Please do not modify this file if you want to add a new entry. Create in
+# this directory a new file "<base_name>.<idofyourmod>.sii" where <base_name> is name of
+# base file without the extension (e.g. "city" for "/def/city.sii") and <idofyourmod> is
+# some string which is unlikely to conflict with other mod.
+
+
+@include "units/interior_scania_touring_23_oculus.sui"
+@include "units/interior_man_lions_24_oculus.sui"
+@include "units/interior_volvo_9700_23_oculus.sui"
+
+}
+
+

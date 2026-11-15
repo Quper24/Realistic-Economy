@@ -1,0 +1,12 @@
+# Sound location
+	sound_location_engine: rear
+	sound_location_exhaust: rear
+
+
+# Configuration of the engine sounds for the specific truck.
+	sounds:5
+	sounds[]: "engine|/def/vehicle/bus/scania.touring_23/engine/sound_engine.soundref"
+	sounds[]: "exhaust|/def/vehicle/bus/scania.touring_23/engine/sound_exhaust.soundref"
+	sounds[]: "start_bad|/def/vehicle/bus/scania.touring_23/engine/sound_start_bad.soundref"
+	sounds[]: "turbo|/def/vehicle/bus/scania.touring_23/engine/sound_turbo.soundref"
+	sounds[]: "remote|/def/vehicle/bus/scania.touring_23/engine/sound_engine_rm.soundref"

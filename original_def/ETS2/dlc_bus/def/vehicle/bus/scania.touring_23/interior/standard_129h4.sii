@@ -1,0 +1,60 @@
+SiiNunit
+{
+accessory_interior_data	: std_129h4.scania.touring_23.interior
+{
+	name: "@@interior_standard@@"
+	price: 32000
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/interior/model/standard_129h4_int"
+
+	model: "/vehicle/bus/scania_touring_23/interior/model/standard_129h4_int.pmd"
+	collision: "/vehicle/bus/scania_touring_23/interior/model/standard_129h4_int.pmc"
+
+	animated_model: "/vehicle/bus/scania_touring_23/interior/model/anim.pmd"
+
+	look: Default
+	variant: Default
+
+	speed_limiter_value: 100
+
+@include "animations.sui"
+@include "computers.sui"
+
+	ext_model: "/vehicle/bus/scania_touring_23/interior/standard_129h4.pmd"
+	ext_variant: Default
+	ext_look: Default
+
+	glass_panes[]: .scania.touring_23.pane.f_head_w
+	glass_panes[]: .scania.touring_23.pane.l_st_w
+	glass_panes[]: .scania.touring_23.pane.l_op_w
+	glass_panes[]: .scania.touring_23.pane.r_top
+	glass_panes[]: .scania.touring_23.pane.r_bot
+	glass_panes[]: .scania.touring_23.pane.r_side_1
+	glass_panes[]: .scania.touring_23.pane.r_side_2
+	glass_panes[]: .scania.touring_23.pane.r_side_4x2
+	glass_panes[]: .scania.touring_23.pane.l_side_1
+	glass_panes[]: .scania.touring_23.pane.l_side_2
+	glass_panes[]: .scania.touring_23.pane.l_side_4x2
+	glass_panes[]: .scania.touring_23.pane.rear_4x2
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/rv_mirror/standard.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/carpet/standard_gray_129h4.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/codrv_seat/standard_black_crew.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/curtains/fabric_orange_129h4.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/intlight_bgr/ambient_blue_129h4.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/p_seats/leather_orange_129h4.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/steering_w/standard.sii"
+
+@include "sound.sui"
+@include "sound_effects.sui"
+@include "seat.sui"
+@include "int_shadow_129h4.sui"
+}
+@include "glass_129h4.sui"
+
+@include "sound_effects_units.sui"
+}

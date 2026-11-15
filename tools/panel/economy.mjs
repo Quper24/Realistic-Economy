@@ -14,6 +14,12 @@ export const mods = {
 
 const truck = 'def/economy_data.sii';
 const roadTrip = 'def/car_economy_data.sii';
+export const coaches = 'def/bus_economy_data.sii';
+const coachFields = [
+  ['Coaches', 'Фиксированная выплата за рейс', 'coach_fixed_revenue', true, undefined, 'fixed_revenue'],
+  ['Coaches', 'Оплата за километр маршрута', 'coach_revenue_per_km', true, 'perKm', 'revenue_per_km'],
+  ['Coaches', 'Штраф за отказ от рейса', 'coach_abandoned_job_fine', true, undefined, 'abandoned_job_fine']
+];
 const truckFields = [
   ['Гаражи', 'Покупка малого гаража', 'price_small_garage', true],
   ['Гаражи', 'Улучшение гаража', 'price_garage_upgrade', true],
@@ -45,6 +51,9 @@ const roadTripFields = [
 ];
 
 const effects = {
+  coach_fixed_revenue: ['Фиксированная часть оплаты автобусного рейса.'],
+  coach_revenue_per_km: ['Ставка за километр автобусного маршрута до бонусов.'],
+  coach_abandoned_job_fine: ['Базовый штраф за отказ от принятого автобусного рейса.'],
   price_small_garage: ['Цена покупки малого гаража. Введённая сумма задаёт стоимость напрямую.'],
   price_garage_upgrade: ['Цена улучшения гаража. Введённая сумма задаёт стоимость напрямую.'],
   garage_prod_plan_tiny: ['Целевой доход для оценки производительности самого маленького гаража.'],
@@ -97,9 +106,10 @@ export async function loadEconomy(root, id) {
   const rub = id === 'ets2-russia' ? currencies(sources.get(truck)).get('RUB') : 1;
   if (!Number.isFinite(rub) || rub <= 0) throw new Error('Не найден курс RUB в исходном economy_data.sii.');
   const fields = [];
-  for (const [file, definitions] of [[truck, truckFields], [roadTrip, id === 'ats' ? roadTripFields : []]]) {
-    for (const [group, label, key, monetary, kind] of definitions) {
-      replaceField(sources.get(file), key, raw => {
+  for (const [file, definitions] of [[truck, truckFields], [roadTrip, id === 'ats' ? roadTripFields : []],
+    [coaches, id === 'ats' ? [] : coachFields]]) {
+    for (const [group, label, key, monetary, kind, siiKey = key] of definitions) {
+      replaceField(sources.get(file), siiKey, raw => {
         const range = kind === 'range';
         const original = range ? raw.replace(/^\(|\)$/g, '').split(',').map(Number) : Number(raw);
         if (range ? original.length !== 2 || !original.every(Number.isFinite) : !Number.isFinite(original)) {
@@ -108,7 +118,7 @@ export async function loadEconomy(root, id) {
         const display = number => monetary ? Number((number * rub).toFixed(6)) : number;
         const value = range ? original.map(display) : display(original);
         const [effect, observation] = effects[key];
-        fields.push({ group, label, key, monetary, kind, file, original, value, effect, observation });
+        fields.push({ group, label, key, siiKey, monetary, kind, file, original, value, effect, observation });
         return raw;
       });
     }
@@ -166,7 +176,7 @@ export function makeDraft(economy, request) {
     const next = show(range ? converted : converted[0]);
     const before = show(field.original);
     if (show(value) === show(field.value) || next === before) continue;
-    sources.set(field.file, replaceField(sources.get(field.file), key, raw => {
+    sources.set(field.file, replaceField(sources.get(field.file), field.siiKey, raw => {
       if (Number(raw) !== field.original && !range && Number(raw) !== Number(next)) {
         throw new Error(`Поле ${key} изменено и в форме, и в редакторе SII. Оставьте одну правку.`);
       }

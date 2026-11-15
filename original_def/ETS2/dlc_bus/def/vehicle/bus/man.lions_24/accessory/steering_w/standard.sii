@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std.man.lions_24.steering_w
+{
+	name: "@@steering_w_standard@@"
+	price: 550
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/steering_w/standard_int"
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	interior_model: "/vehicle/bus/man_lions_24/accessory/steering_w/standard_int.pmd"
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/steering_w/standard.pmd"
+
+	variant: default
+	look: default
+}
+}

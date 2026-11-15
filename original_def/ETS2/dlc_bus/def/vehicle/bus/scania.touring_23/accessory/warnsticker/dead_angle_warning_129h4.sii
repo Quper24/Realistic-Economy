@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : daw_129h4.scania.touring_23.warnsticker
+{
+	name: "@@warnsticker_dead_angle_warning@@"
+	price: 90
+	unlock: 0
+	part_type: aftermarket
+
+	icon: "bus/scania_touring_23/accessory/warnsticker/warnsticker_129h4"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/warnsticker/warnsticker_129h4.pmd"
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

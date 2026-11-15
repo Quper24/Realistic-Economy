@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : cam_pla.volvo.9700_23.mirror
+{
+	name: "@@mirror_camera_plastic@@"
+	price: 3750
+	unlock: 9
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/mirror/camera_plastic"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/mirror/camera_plastic.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/mirror/camera_plastic_int.pmd"
+
+	overrides[]: "/def/vehicle/bus/volvo.9700_23/accessory/int_display/digital.sii"
+
+	variant: default
+	look: default
+}
+}

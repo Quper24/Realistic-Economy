@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_int_ui_data : digital.volvo.9700_23.int_display
+{
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/int_display/digital.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/int_display/digital_int.pmd"
+
+	ui_path: "/ui/dashboard/volvo_9700_23_cam_mirrors.sii"
+	ui_drawable_texture_path: "/vehicle/bus/volvo_9700_23/accessory/int_display/cam_mirrors_ui.tobj"
+	ui_drawable_size: (512, 1024)
+
+	electric_type: vehicle_interior
+
+	variant: default
+	look: default
+}
+}

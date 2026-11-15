@@ -1,0 +1,8 @@
+SiiNunit
+{
+accessory_paint_job_data : color3m_a.scania.touring_23.paint_job
+{
+@include "color3m_settings.sui"
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.volvo.9700_23.r_bumper
+{
+	name: "@@bumper_standard_painted@@"
+	price: 900
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/r_bumper/standard_paint"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/r_bumper/standard_paint.pmd"
+}
+}

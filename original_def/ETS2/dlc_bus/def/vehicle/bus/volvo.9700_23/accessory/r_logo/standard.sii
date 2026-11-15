@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std.volvo.9700_23.r_logo
+{
+	name: "@@r_logo_standard@@"
+	price: 85
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/r_logo/standard"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/r_logo/standard.pmd"
+}
+}

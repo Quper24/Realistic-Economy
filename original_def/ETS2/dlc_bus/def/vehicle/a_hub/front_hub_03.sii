@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_rim_data : 3.ahub
+{
+	name: "@@fhub_synergy@@"
+	price: 720
+	unlock: 4
+	icon: "hub/front_hub_03"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/hub/front_hub_03.pmd"
+	# scania
+}
+}

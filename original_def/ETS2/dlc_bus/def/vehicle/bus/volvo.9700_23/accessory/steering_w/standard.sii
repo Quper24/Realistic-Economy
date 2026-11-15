@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data :  std.volvo.9700_23.steering_w
+{
+	name: "@@steering_w_standard@@"
+	price: 650
+	unlock: 0
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	icon: "bus/volvo_9700_23/accessory/steering_w/standard_int"
+
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/steering_w/standard_int.pmd"
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/steering_w/standard.pmd"
+}
+}

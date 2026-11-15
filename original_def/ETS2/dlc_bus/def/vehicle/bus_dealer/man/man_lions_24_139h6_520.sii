@@ -1,0 +1,333 @@
+SiiNunit
+{
+vehicle : .bus {
+	accessories[]: .data
+	accessories[]: .chassis
+	accessories[]: .cabin
+	accessories[]: .engine
+	accessories[]: .transm
+	accessories[]: .interior
+	accessories[]: .headl
+	accessories[]: .paint
+	accessories[]: .tank
+	accessories[]: .a_cover
+	accessories[]: .a_cover2
+	accessories[]: .a_disc
+	accessories[]: .a_disc2
+	accessories[]: .a_hub
+	accessories[]: .a_hub2
+	accessories[]: .a_nuts
+	accessories[]: .a_nuts2
+	accessories[]: .a_tire
+	accessories[]: .a_tire2
+	accessories[]: .b_cover
+	accessories[]: .b_disc
+	accessories[]: .b_hub
+	accessories[]: .b_nuts
+	accessories[]: .b_tire
+	accessories[]: .bus_panel
+	accessories[]: .carpet
+	accessories[]: .codrv_seat
+	accessories[]: .curtains
+	accessories[]: .f_badge
+	accessories[]: .f_bumper
+	accessories[]: .f_intake_bar
+	accessories[]: .f_intake_cab
+	accessories[]: .f_light
+	accessories[]: .f_logo
+	accessories[]: .f_mudflap
+	accessories[]: .f_wnd_frame
+	accessories[]: .int_display
+	accessories[]: .intlight_bgr
+	accessories[]: .mirror
+	accessories[]: .p_seats
+	accessories[]: .r_badge
+	accessories[]: .r_bumper
+	accessories[]: .r_light
+	accessories[]: .r_logo
+	accessories[]: .r_mudflap
+	accessories[]: .r_panel
+	accessories[]: .rv_mirror
+	accessories[]: .s_badge
+	accessories[]: .steering_w
+	accessories[]: .tpanel
+	accessories[]: .warnsticker
+}
+
+vehicle_accessory : .data {
+	data_path: "/def/vehicle/bus/man.lions_24/data.sii"
+}
+
+
+vehicle_accessory : .chassis {
+	data_path: "/def/vehicle/bus/man.lions_24/chassis/139_6x24.sii"
+}
+
+
+vehicle_accessory : .cabin {
+	data_path: "/def/vehicle/bus/man.lions_24/cabin/139h6.sii"
+}
+
+
+vehicle_accessory : .engine {
+	data_path: "/def/vehicle/bus/man.lions_24/engine/d2676_382.sii"
+}
+
+
+vehicle_accessory : .transm {
+	data_path: "/def/vehicle/bus/man.lions_24/transmission/tm_1226ddr.sii"
+}
+
+
+vehicle_accessory : .interior {
+	data_path: "/def/vehicle/bus/man.lions_24/interior/standard_139h6.sii"
+}
+
+
+vehicle_accessory : .headl {
+	data_path: "/def/vehicle/bus/man.lions_24/head_light/led.sii"
+}
+
+
+vehicle_paint_job_accessory : .paint {
+	mask_r_color: (1.000000, 0.000000, 0.000000)
+	mask_g_color: (0.000000, 1.000000, 0.000000)
+	mask_b_color: (0.000000, 0.000000, 1.000000)
+	flake_color: (0.318547, 0.296121, 0.258183)
+	flip_color: (0.318547, 0.296121, 0.258183)
+	base_color: (0.254136, 0.226966, 0.177901)
+	data_path: "/def/vehicle/bus/man.lions_24/paint_job/color6m_b.sii"
+}
+
+
+vehicle_addon_accessory : .tank {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/tank/525l_185l.sii"
+}
+
+
+vehicle_wheel_accessory : .a_cover {
+	offset: 0
+	data_path: "/def/vehicle/a_cover/front_hub_cover_man.sii"
+}
+
+
+vehicle_wheel_accessory : .a_cover2 {
+	offset: 2
+	data_path: "/def/vehicle/a_cover/front_hub_cover_man.sii"
+}
+
+
+vehicle_wheel_accessory : .a_disc {
+	offset: 0
+	data_path: "/def/vehicle/a_disc/front_disc_03.sii"
+}
+
+
+vehicle_wheel_accessory : .a_disc2 {
+	offset: 2
+	data_path: "/def/vehicle/a_disc/front_disc_03.sii"
+}
+
+
+vehicle_wheel_accessory : .a_hub {
+	offset: 0
+	data_path: "/def/vehicle/a_hub/front_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .a_hub2 {
+	offset: 2
+	data_path: "/def/vehicle/a_hub/front_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .a_nuts {
+	offset: 0
+	data_path: "/def/vehicle/a_nuts/front_nuts_02_chrome.sii"
+}
+
+
+vehicle_wheel_accessory : .a_nuts2 {
+	offset: 2
+	data_path: "/def/vehicle/a_nuts/front_nuts_02_chrome.sii"
+}
+
+
+vehicle_wheel_accessory : .a_tire {
+	offset: 0
+	data_path: "/def/vehicle/a_tire/1.sii"
+}
+
+
+vehicle_wheel_accessory : .a_tire2 {
+	offset: 2
+	data_path: "/def/vehicle/a_tire/1.sii"
+}
+
+
+vehicle_wheel_accessory : .b_cover {
+	offset: 0
+	data_path: "/def/vehicle/b_cover/rear_hub_cover_man.sii"
+}
+
+
+vehicle_wheel_accessory : .b_disc {
+	offset: 0
+	data_path: "/def/vehicle/b_disc/rear_disc_01.sii"
+}
+
+
+vehicle_wheel_accessory : .b_hub {
+	offset: 0
+	data_path: "/def/vehicle/b_hub/rear_hub_01.sii"
+}
+
+
+vehicle_wheel_accessory : .b_nuts {
+	offset: 0
+	data_path: "/def/vehicle/b_nuts/rear_nuts_02_chrome.sii"
+}
+
+
+vehicle_wheel_accessory : .b_tire {
+	offset: 0
+	data_path: "/def/vehicle/b_tire/1.sii"
+}
+
+
+vehicle_addon_accessory : .bus_panel {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/bus_panel/standard_125.sii"
+}
+
+
+vehicle_addon_accessory : .carpet {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/carpet/standard_red_139h6.sii"
+}
+
+
+vehicle_drv_plate_accessory : .codrv_seat {
+	text: ""
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/codrv_seat/standard_black_crew.sii"
+}
+
+
+vehicle_addon_accessory : .curtains {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/curtains/fabric_black_139h6.sii"
+}
+
+
+vehicle_addon_accessory : .f_badge {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_badge/standard_chrome.sii"
+}
+
+
+vehicle_addon_accessory : .f_bumper {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_bumper/standard_paint.sii"
+}
+
+
+vehicle_addon_accessory : .f_intake_bar {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_intake_bar/standard_chrome_glossy.sii"
+}
+
+
+vehicle_addon_accessory : .f_intake_cab {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_intake_cab/standard_glossy.sii"
+}
+
+
+vehicle_addon_accessory : .f_light {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_light/standard_led.sii"
+}
+
+
+vehicle_addon_accessory : .f_logo {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_logo/standard_chrome.sii"
+}
+
+
+vehicle_addon_accessory : .f_mudflap {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_mudflap/standard.sii"
+}
+
+
+vehicle_addon_accessory : .f_wnd_frame {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/f_wnd_frame/standard_paint.sii"
+}
+
+
+vehicle_addon_accessory : .int_display {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/int_display/digital.sii"
+}
+
+
+vehicle_addon_accessory : .intlight_bgr {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/intlight_bgr/ambient_green_139h6.sii"
+}
+
+
+vehicle_addon_accessory : .mirror {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/mirror/camera_paint.sii"
+}
+
+
+vehicle_addon_accessory : .p_seats {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/p_seats/leather_lines_139h6.sii"
+}
+
+
+vehicle_addon_accessory : .r_badge {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_badge/standard_chrome.sii"
+}
+
+
+vehicle_addon_accessory : .r_bumper {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_bumper/standard_paint.sii"
+}
+
+
+vehicle_addon_accessory : .r_light {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_light/standard.sii"
+}
+
+
+vehicle_addon_accessory : .r_logo {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_logo/standard_chrome.sii"
+}
+
+
+vehicle_addon_accessory : .r_mudflap {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_mudflap/standard.sii"
+}
+
+
+vehicle_addon_accessory : .r_panel {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/r_panel/standard_paint.sii"
+}
+
+
+vehicle_addon_accessory : .rv_mirror {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/rv_mirror/standard.sii"
+}
+
+
+vehicle_addon_accessory : .s_badge {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/s_badge/standard_chrome.sii"
+}
+
+
+vehicle_addon_accessory : .steering_w {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/steering_w/standard.sii"
+}
+
+
+vehicle_addon_accessory : .tpanel {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/tpanel/temperature.sii"
+}
+
+vehicle_addon_accessory : .warnsticker {
+	data_path: "/def/vehicle/bus/man.lions_24/accessory/warnsticker/dead_angle_warning_139h6.sii"
+}
+
+
+}

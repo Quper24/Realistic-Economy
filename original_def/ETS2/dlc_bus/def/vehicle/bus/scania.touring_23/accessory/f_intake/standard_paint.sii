@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.scania.touring_23.f_intake
+{
+	name: "@@f_intake_standard_painted@@"
+	price: 1850
+	unlock: 7
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/f_intake/standard_paint"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/f_intake/standard_paint.pmd"
+}
+}

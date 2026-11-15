@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : std.scania.touring_23.rv_mirror
+{
+	name: "@@mirror_standard@@"
+	price: 150
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/rv_mirror/standard_int"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/rv_mirror/standard.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/rv_mirror/standard_int.pmd"
+}
+}

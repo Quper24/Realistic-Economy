@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std_glo.scania.touring_23.f_wnd_frame
+{
+	name: "@@f_wnd_frame_standard_glossy@@"
+	price: 720
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/f_wnd_frame/standard_gloss"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/f_wnd_frame/standard_gloss.pmd"
+}
+}

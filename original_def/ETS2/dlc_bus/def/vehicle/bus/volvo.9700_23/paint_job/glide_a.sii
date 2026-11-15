@@ -1,0 +1,9 @@
+SiiNunit
+{
+accessory_paint_job_data : glide_a.volvo.9700_23.paint_job
+{
+@include "glide_settings.sui"
+	paint_job_mask: "/vehicle/bus/upgrade/paintjob/volvo_9700_23/glide/pjm_at_0x0_size_4096x2048.tobj"
+	suitable_for[]: "143d6.volvo.9700_23.cabin"
+}
+}

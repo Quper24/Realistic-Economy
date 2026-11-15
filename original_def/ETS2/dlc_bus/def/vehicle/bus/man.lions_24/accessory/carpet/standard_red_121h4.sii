@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_rd_121h4.man.lions_24.carpet
+{
+	name: "@@carpet_standard_red@@"
+	price: 3800
+	unlock: 3
+	part_type: factory
+
+	icon: "bus/man_lions_24/accessory/carpet/flooring_121h4_int_carpet_red"
+
+	interior_model: "/vehicle/bus/man_lions_24/accessory/carpet/flooring_121h4_int.pmd"
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/carpet/flooring_121h4.pmd"
+
+	variant: default
+	look: carpet_red
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

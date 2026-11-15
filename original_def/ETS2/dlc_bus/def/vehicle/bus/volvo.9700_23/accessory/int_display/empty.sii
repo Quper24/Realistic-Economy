@@ -1,0 +1,10 @@
+SiiNunit
+{
+accessory_addon_data : empty.volvo.9700_23.int_display
+{
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/int_display/empty.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/int_display/empty.pmd"
+	# exterior_model_uk: "/vehicle/bus/volvo_9700_23/accessory/int_display/empty.pmd"
+	# interior_model_uk: "/vehicle/bus/volvo_9700_23/accessory/int_display/empty.pmd"
+}
+}

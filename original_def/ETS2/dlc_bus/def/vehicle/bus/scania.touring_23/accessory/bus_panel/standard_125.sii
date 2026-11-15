@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_bus_panel_data : std_125.scania.touring_23.bus_panel
+{
+	name: "@@bus_panel_standard_destination_display@@"
+	price: 1600
+	unlock: 0
+	icon: "bus/upgrade/bus_panel/panel_125"
+	part_type: aftermarket
+
+	electric_type: vehicle_ignition
+	interior_model: "/vehicle/bus/upgrade/bus_panel/panel_125_int.pmd"
+	exterior_model: "/vehicle/bus/upgrade/bus_panel/panel_125.pmd"
+}
+}

@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : std_bl_143d6.volvo.9700_23.carpet
+{
+	name: "@@carpet_standard_blue@@"
+	price: 5800
+	unlock: 3
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/carpet/standard_143d6_int_crpt_blue"
+
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/carpet/standard_143d6_int.pmd"
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/carpet/standard_143d6.pmd"
+
+	variant: default
+	look: crpt_blue
+}
+}

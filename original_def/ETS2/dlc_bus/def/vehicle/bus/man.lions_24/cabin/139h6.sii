@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_cabin_data : 139h6.man.lions_24.cabin
+{
+	name: "@@busbody_l_139m@@"
+	price: 122000
+	unlock: 8
+
+	icon: "bus/man_lions_24/cabin/cab_139h6"
+	part_type: factory
+
+	model: "/vehicle/bus/man_lions_24/cabin/cab_139h6.pmd"
+	collision: "/vehicle/bus/man_lions_24/cabin/cab_139h6.pmc"
+
+	variant: default
+	look: default
+
+	wiper_model: "/vehicle/bus/man_lions_24/cabin/wiper.pmd"
+	wiper_anim: "/vehicle/bus/man_lions_24/cabin/wiper_anim.pma"
+
+	windows_model: "/vehicle/bus/man_lions_24/cabin/win_open.pmd"
+	left_window_anim: "/vehicle/bus/man_lions_24/cabin/left_window_anim.pma"
+
+	animation[]: .shade
+	animation[]: .entrance
+
+	defaults[]: "/def/vehicle/bus/man.lions_24/chassis/139_6x24.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/interior/standard_139h6.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/paint_job/color1_b.sii"
+
+	drl_with_headlights: 0.2
+
+	suspension: false
+	doors: 2
+
+@include "sound.sui"
+}
+
+vehicle_animation_data : .shade
+{
+	type: windscreen_left_shade
+
+	anim: "/vehicle/bus/man_lions_24/cabin/windscreen_shade_anim.pma"
+	model: "/vehicle/bus/man_lions_24/cabin/windscreen.pmd"
+}
+
+vehicle_animation_data : .entrance
+{
+	type: entrance_doors
+
+	anim: "/vehicle/bus/man_lions_24/cabin/entrance_anim_139h6.pma"
+	model: "/vehicle/bus/man_lions_24/cabin/doors_139h6.pmd"
+
+	extend_retract_duration: (8.0,7.0)
+}
+}

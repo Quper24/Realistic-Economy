@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.man.lions_24.mirror
+{
+	name: "@@mirror_standard_painted@@"
+	price: 1450
+	unlock: 6
+
+	icon: "bus/man_lions_24/accessory/mirror/standard_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/mirror/standard_paint.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/mirror/standard_paint_int.pmd"
+
+	overrides[]: "/def/vehicle/bus/man.lions_24/accessory/int_display/empty.sii"
+
+	variant: default
+	look: default
+}
+}

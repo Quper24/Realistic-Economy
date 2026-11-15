@@ -1,0 +1,8 @@
+SiiNunit
+{
+accessory_paint_job_data : color7m_a.man.lions_24.paint_job
+{
+@include "color7m_settings.sui"
+	suitable_for[]: "121h4.man.lions_24.cabin"
+}
+}

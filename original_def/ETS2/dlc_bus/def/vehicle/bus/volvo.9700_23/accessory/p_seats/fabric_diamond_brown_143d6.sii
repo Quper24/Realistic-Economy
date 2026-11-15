@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : f_d_br_143d6.volvo.9700_23.p_seats
+{
+	name: "@@p_seats_fabric_diamond_brown@@"
+	price: 26800
+	unlock: 8
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/p_seats/fabric_143d6_int_brown"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/p_seats/fabric_143d6.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/p_seats/fabric_143d6_int.pmd"
+
+	variant: default
+	look: brown
+}
+}

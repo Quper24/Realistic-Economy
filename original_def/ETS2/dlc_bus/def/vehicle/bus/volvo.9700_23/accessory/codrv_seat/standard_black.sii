@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_bk.volvo.9700_23.codrv_seat
+{
+	name: "@@codrv_seat_standard_black@@"
+	price: 2400
+	unlock: 0
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	icon: "bus/volvo_9700_23/accessory/codrv_seat/standard_fabric_int"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/codrv_seat/standard_fabric.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/codrv_seat/standard_fabric_int.pmd"
+}
+}

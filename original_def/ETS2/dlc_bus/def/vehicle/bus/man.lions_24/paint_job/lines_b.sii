@@ -1,0 +1,9 @@
+SiiNunit
+{
+accessory_paint_job_data : lines_b.man.lions_24.paint_job
+{
+@include "lines_settings.sui"
+	paint_job_mask: "/vehicle/bus/upgrade/paintjob/man_lions_24/lines/pjm_at_0x0_size_4096x2048.tobj"
+	suitable_for[]: "139h6.man.lions_24.cabin"
+}
+}

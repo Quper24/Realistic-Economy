@@ -1,0 +1,62 @@
+SiiNunit
+{
+accessory_interior_data	: std_121h4.man.lions_24.interior
+{
+	name: "@@interior_standard@@"
+	price: 28500
+	unlock: 0
+	icon: "bus/man_lions_24/interior/model/standard_121h4_int"
+	part_type: factory
+
+	model: "/vehicle/bus/man_lions_24/interior/model/standard_121h4_int.pmd"
+	collision: "/vehicle/bus/man_lions_24/interior/model/standard_121h4_int.pmc"
+
+	animated_model: "/vehicle/bus/man_lions_24/interior/model/anim.pmd"
+
+	look: Default
+	variant: Default
+
+	speed_limiter_value: 100
+
+@include "animations.sui"
+@include "computers.sui"
+
+	ext_model: "/vehicle/bus/man_lions_24/interior/model/standard_121h4.pmd"
+	ext_variant: Default
+	ext_look: Default
+
+	glass_panes[]: .man.lions_24.pane.front
+	glass_panes[]: .man.lions_24.pane.l_st_w
+	glass_panes[]: .man.lions_24.pane.l_op_w
+	glass_panes[]: .man.lions_24.pane.r_bot
+	glass_panes[]: .man.lions_24.pane.r_top
+	glass_panes[]: .man.lions_24.pane.r_passide1
+	glass_panes[]: .man.lions_24.pane.r_passide2
+	glass_panes[]: .man.lions_24.pane.r_passide3
+	glass_panes[]: .man.lions_24.pane.l_passide1
+	glass_panes[]: .man.lions_24.pane.l_passide2
+	glass_panes[]: .man.lions_24.pane.l_passide3
+	glass_panes[]: .man.lions_24.pane.rear_121
+	glass_panes[]: .man.lions_24.pane.top_121
+	glass_panes[]: .man.lions_24.pane.top_share
+
+	suitable_for[]: "121h4.man.lions_24.cabin"
+
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/rv_mirror/standard.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/codrv_seat/standard_black.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/steering_w/standard.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/curtains/fabric_yellow_121h4.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/p_seats/fabric_green_121h4.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/intlight_bgr/ambient_green_121h4.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/carpet/standard_gray_121h4.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/tpanel/temperature.sii"
+
+@include "sound.sui"
+@include "sound_effects.sui"
+@include "seat.sui"
+@include "int_shadow_121h4.sui"
+}
+@include "glass_121.sui"
+
+@include "sound_effects_units.sui"
+}

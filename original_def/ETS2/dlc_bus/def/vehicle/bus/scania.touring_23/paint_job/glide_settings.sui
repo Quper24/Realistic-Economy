@@ -1,0 +1,24 @@
+	name: "@@pj_swooshmaster@@"
+	price: 16900
+	unlock: 14
+	base_color_locked: false
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.558340, 0.019382, 0.019382)
+	color_variant[]: (0.003677, 0.016811, 0.056135)
+	color_variant[]: (0.686657, 0.760495, 0.822755)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.054480, 0.715665, 0.396755)
+	color_variant[]: (0.439657, 0.527091, 0.551987)
+	color_variant[]: (0.000607, 0.086509, 0.074221)
+	color_variant[]: (0.327778, 0.219526, 0.138432)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.152938, 0.109471, 0.076185)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	icon: "bus/upgrade/paintjob/shared/glide"
+	mask_b_color: (0.930111, 0.391552, 0.002428)
+	mask_b_locked: false
+	mask_g_color: (0.007501, 0.025187, 0.138432)
+	mask_g_locked: false
+	mask_r_color: (0.930111, 0.391552, 0.002428)
+	mask_r_locked: false
+	part_type: "aftermarket"

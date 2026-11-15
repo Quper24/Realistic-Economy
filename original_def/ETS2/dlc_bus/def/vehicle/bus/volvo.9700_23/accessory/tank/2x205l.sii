@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_tank_data : 2x205l.volvo.9700_23.tank
+{
+	name: "@@tank_2x205_l@@"
+	price: 1800
+	unlock: 0
+	icon: "bus/volvo_9700_23/accessory/tank/tank2x205l"
+	part_type: factory
+
+	exterior_model: "/vehicle/share/models/accessory/generic/empty.pmd"
+
+	fuel_tank_size: 410.0
+}
+}

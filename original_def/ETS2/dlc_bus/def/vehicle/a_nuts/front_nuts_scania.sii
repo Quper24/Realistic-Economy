@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_rim_data : scania.anuts
+{
+	name: "@@fnuts_scania@@"
+	price: 1575
+	unlock: 0
+	model: "/vehicle/bus/upgrade/wheel/nuts/front_nuts_scania.pmd"
+	icon: "bus/upgrade/wheel/nuts/front_nuts_scania"
+	part_type: aftermarket
+
+	suitable_for[]: "*.scania.touring_23.chassis"
+}
+}

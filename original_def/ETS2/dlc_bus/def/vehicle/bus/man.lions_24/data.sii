@@ -1,0 +1,65 @@
+SiiNunit
+{
+accessory_truck_data : vehicle.man.lions_24
+{
+	info[]: "@@brand_man@@"
+	info[]: "@@series_man_lions_2024@@"
+	info[]: "@@description_man_lions_2024@@"
+
+	driver_model: "/asset/character/human/driver_bus/$driver_type$/driver.pmd"
+	driver_animation: "/asset/character/human/driver_bus/$driver_type$/man_lions_coach_2024_ani.pma"
+
+	behind_camera: camera.behind.bus
+	interior_camera: camera.interior.man.lions_24
+	interior_camera_oculus: camera.interior.man.lions_24.oculus
+	bumper_camera: camera.bumper.man.lions_24
+	window_camera: camera.window.basic
+	cabin_camera: camera.cabin.basic
+	wheel_camera: camera.wheel.basic
+	top_camera: camera.top.basic
+	tv_camera: camera.tv.basic
+	wander_camera: camera.wander
+	debug_camera: camera.debug
+
+	fallback[]: "chassis|121_4x2.sii"
+	fallback[]: "cabin|121h4.sii"
+	fallback[]: "interior|standard_121h4.sii"
+	fallback[]: "engine|d2676_324.sii"
+	fallback[]: "transmission|tm_1226ddr.sii"
+	fallback[]: "paint_job|color1_a.sii"
+	fallback[]: "head_light|stock.sii"
+	fallback[]: "a_tire|1.sii"
+	fallback[]: "a_disc|front_disc_02_matt_gray.sii"
+	fallback[]: "a_hub|front_hub_01.sii"
+	fallback[]: "a_nuts|front_nuts_01_steel.sii"
+	fallback[]: "b_tire|1.sii"
+	fallback[]: "b_disc|rear_disc_01.sii"
+	fallback[]: "b_hub|rear_hub_01.sii"
+	fallback[]: "b_nuts|rear_nuts_01_steel.sii"
+
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_badge/standard_chrome.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_bumper/standard_paint.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_intake_bar/standard_chrome_glossy.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_intake_cab/standard_glossy.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_light/standard_led.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_logo/standard_chrome.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/f_wnd_frame/standard_paint.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/mirror/camera_paint.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/r_badge/standard_chrome.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/r_bumper/standard_paint.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/r_light/standard.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/r_logo/standard_chrome.sii"
+
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/r_panel/standard_glossy.sii"
+	defaults[]: "/def/vehicle/bus/man.lions_24/accessory/s_badge/standard_chrome.sii"
+
+@include "/def/vehicle/bus/common_bus_data.sui"
+
+pin_group[]: tank
+	pin_look[]: custom_acc
+	pin_offset[]: (0.0, 0.0, 0.0)
+	pin_dir[]: (1, 0, 0)
+	pin_dir_uk[]: (-1, 0, 0)
+	double_sided[]: false
+}
+}

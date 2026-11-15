@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std.scania.touring_23.f_logo
+{
+	name: "@@f_logo_standard@@"
+	price: 150
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/f_logo/standard"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/f_logo/standard.pmd"
+}
+}

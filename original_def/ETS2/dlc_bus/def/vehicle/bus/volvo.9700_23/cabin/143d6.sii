@@ -1,0 +1,62 @@
+SiiNunit
+{
+accessory_cabin_data : 143d6.volvo.9700_23.cabin
+{
+	name: "@@busbody_dd_40m@@"
+	price: 168000
+	unlock: 0
+	icon: "bus/volvo_9700_23/cabin/cab_143d6"
+	part_type: factory
+
+	model: "/vehicle/bus/volvo_9700_23/cabin/cab_143d6.pmd"
+	collision: "/vehicle/bus/volvo_9700_23/cabin/cab_143d6.pmc"
+	variant: Default
+	look: default
+
+	wiper_model: "/vehicle/bus/volvo_9700_23/cabin/wiper.pmd"
+	wiper_anim: "/vehicle/bus/volvo_9700_23/cabin/wiper_anim.pma"
+
+	windows_model: "/vehicle/bus/volvo_9700_23/cabin/win_open.pmd"
+	left_window_anim: "/vehicle/bus/volvo_9700_23/cabin/left_window_anim.pma"
+
+	animation[]: .shade
+	animation[]: .entrance
+
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/chassis/143_6x24.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/interior/standard_143d6.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/paint_job/color1_a.sii"
+
+	drl_with_headlights: 0.4
+
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/f_bumper/standard_paint_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/f_intake/standard_glossy_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/f_wnd_frame/standard_glossy_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/r_badge/standard_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/r_bumper/standard_paint.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/r_panel/standard_paint_d.sii"
+	defaults[]: "/def/vehicle/bus/volvo.9700_23/accessory/bus_panel/standard_160.sii"
+
+	suspension: false
+	doors: 2
+
+@include "sound.sui"
+}
+
+vehicle_animation_data : .shade
+{
+	type: windscreen_left_shade
+
+	anim: "/vehicle/bus/volvo_9700_23/cabin/windscreen_left_shade.pma"
+	model: "/vehicle/bus/volvo_9700_23/cabin/windscreen.pmd"
+}
+
+vehicle_animation_data : .entrance
+{
+	type: entrance_doors
+
+	anim: "/vehicle/bus/volvo_9700_23/cabin/entrance.pma"
+	model: "/vehicle/bus/volvo_9700_23/cabin/doors.pmd"
+
+	extend_retract_duration: (8.0,7.0)
+}
+}

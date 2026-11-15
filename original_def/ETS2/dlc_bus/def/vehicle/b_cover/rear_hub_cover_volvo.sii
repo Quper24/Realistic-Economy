@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_rim_data : rcov_volvo.bcover
+{
+	name: "@@rcover_volvo_chromed@@"
+	price: 1440
+	unlock: 7
+
+	icon: "bus/upgrade/wheel/cover/rear_hub_cover_volvo_chrome"
+	part_type: factory
+
+	model: "/vehicle/bus/upgrade/wheel/cover/rear_hub_cover_volvo_chrome.pmd"
+
+	paintable: false
+
+	suitable_for[]: "*.volvo.*.chassis"
+}
+}

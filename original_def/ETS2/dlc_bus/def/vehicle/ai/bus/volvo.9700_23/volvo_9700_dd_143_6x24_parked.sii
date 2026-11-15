@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_chassis_data : .chassis.volvo.9700_23.dd_143_6x24
+{
+
+	model: "/vehicle/bus/volvo_9700_23/ai/volvo_9700_23_143d6.pmd"
+	lods[]: "/vehicle/bus/volvo_9700_23/ai/volvo_9700_23_143d6_lod1.pmd"
+	lods[]: "/vehicle/bus/volvo_9700_23/ai/volvo_9700_23_143d6_lod2.pmd"
+	lods[]: "/vehicle/bus/volvo_9700_23/ai/volvo_9700_23_143d6_lod3.pmd"
+	collision: "/vehicle/bus/volvo_9700_23/ai/volvo_9700_23_143d6.pmc"
+	variant: parked
+	look: default
+
+	extended_shadow_texture: "/vehicle/bus/volvo_9700_23/ui_shadow_143_6x24.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+
+}
+}

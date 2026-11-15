@@ -72,8 +72,7 @@ function renderSettings() {
   marketPanel.hidden = ferriesPanel.hidden = Boolean(current.profileGroups);
   if (current.profileGroups) {
     document.querySelector('#rate').textContent =
-      'Топливо, валюты и паромы берутся из Realistic. Включайте в игре один вариант мода.' +
-      (selected === 'ats' ? '' : ' Coaches сохраняет настройки Realistic.');
+      'Топливо, валюты и паромы берутся из Realistic. Включайте в игре один вариант мода.';
     renderProfile(saved);
     return;
   }
@@ -165,7 +164,7 @@ function renderProfile(saved) {
         const rounding = field.rounding ?? 1;
         const native = field.integer ? Math.round(scaled / rounding) * rounding : Number(scaled.toFixed(6));
         const converted = field.integer ? Number((native * current.rub).toFixed(6)) : native;
-        const unit = field.integer ? ' ' + current.mod.currency : '';
+        const unit = field.integer || field.monetary ? ' ' + current.mod.currency + (field.kind === 'perKm' ? '/км' : '') : '';
         values.textContent = `Realistic ${field.value}${unit} → ${multiplier > 0 && multiplier <= 10 ? converted + unit : '—'}`;
       };
       const validate = () => input.setCustomValidity(input.valueAsNumber === 0 ? 'Укажите коэффициент больше 0.' : '');

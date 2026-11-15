@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : fab_bk_143d6.volvo.9700_23.curtains
+{
+	name: "@@curtains_fabric_black@@"
+	price: 1800
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/curtains/standard_fabric_143d6_int_black"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/curtains/standard_fabric_143d6.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/curtains/standard_fabric_143d6_int.pmd"
+
+	variant: default
+	look: black
+}
+}

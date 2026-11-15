@@ -1,0 +1,106 @@
+//////// cab 4x2 ///////////
+traffic_vehicle : traffic.man.lions_24.hd_121_4x2.parked
+{
+	accessories[]: .man.lions_24.hd_121_4x2.parked.chassis
+	accessories[]: .man.lions_24.hd_121_4x2.parked.fwheel
+	accessories[]: .man.lions_24.hd_121_4x2.parked.rwheel
+
+	max_speed: 100
+
+	vehicle_mass: 18000
+	engine_power: 336
+
+	sound_move[]: "/sound/traffic/bus_1.soundref"
+	sound_move[]: "/sound/traffic/bus_horn_1.soundref"
+
+	#color from upgrade shop
+	color[]: (0.887891, 0.863157, 0.752942) #Pure White
+	color[]: (0.514918, 0.496933, 0.456411) 
+	color[]: (0.271, 0.286, 0.294) #Telegrey 2
+	color[]: (0.3, 0.004, 0.004) #Ruby Red
+	color[]: (0.003348, 0.003348, 0.003348) #Jet Black
+	color[]: (0.000000, 0.068478, 0.191215) #Gentian Blue
+	color[]: (0, 0.341, 0.561) #Sky Blue
+	color[]: (0.590593, 0.266356, 0.000000) #Signal Yellow
+	color[]: (0.804, 0.114, 0) #Pure Orange
+	color[]: (0.655, 0.663, 0.647) #Light Grey
+	color[]: (0.157, 0.365, 0.016) #Yellow Green
+	color[]: (0.827, 0.753, 0) #Sulfur Yellow
+
+	tags[]: coach
+			
+@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .man.lions_24.hd_121_4x2.parked.chassis
+{
+	data_path: "/def/vehicle/ai/bus/man.lions_24/man_lions_24_hd_121_4x2_parked.sii"
+}
+vehicle_wheel_accessory: .man.lions_24.hd_121_4x2.parked.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .man.lions_24.hd_121_4x2.parked.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/r_wheel/steel.sii"
+}
+
+
+//////// cab 6x2 ///////////
+traffic_vehicle : traffic.man.lions_24.hd_139_6x24.parked
+{
+	accessories[]: .man.lions_24.hd_139_6x24.parked.chassis
+	accessories[]: .man.lions_24.hd_139_6x24.parked.fwheel
+	accessories[]: .man.lions_24.hd_139_6x24.parked.rwheel
+	accessories[]: .man.lions_24.hd_139_6x24.parked.fwheel2
+
+	max_speed: 100
+
+	# trailer_chains[]: "truck_semi"
+
+	vehicle_mass: 20000
+	engine_power: 336
+
+	sound_move[]: "/sound/traffic/bus_1.soundref"
+	sound_horn[]: "/sound/traffic/bus_horn_1.soundref"
+
+	#color from upgrade shop
+	color[]: (0.887891, 0.863157, 0.752942) #Pure White
+	color[]: (0.514918, 0.496933, 0.456411) 
+	color[]: (0.271, 0.286, 0.294) #Telegrey 2
+	color[]: (0.3, 0.004, 0.004) #Ruby Red
+	color[]: (0.003348, 0.003348, 0.003348) #Jet Black
+	color[]: (0.000000, 0.068478, 0.191215) #Gentian Blue
+	color[]: (0, 0.341, 0.561) #Sky Blue
+	color[]: (0.590593, 0.266356, 0.000000) #Signal Yellow
+	color[]: (0.804, 0.114, 0) #Pure Orange
+	color[]: (0.655, 0.663, 0.647) #Light Grey
+	color[]: (0.157, 0.365, 0.016) #Yellow Green
+	color[]: (0.827, 0.753, 0) #Sulfur Yellow
+
+	tags[]: coach
+
+@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .man.lions_24.hd_139_6x24.parked.chassis
+{
+	data_path: "/def/vehicle/ai/bus/man.lions_24/man_lions_24_hd_139_6x24_parked.sii"
+}
+vehicle_wheel_accessory: .man.lions_24.hd_139_6x24.parked.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .man.lions_24.hd_139_6x24.parked.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/r_wheel/steel.sii"
+}
+vehicle_wheel_accessory: .man.lions_24.hd_139_6x24.parked.fwheel2
+{
+	offset: 2
+	data_path: "/def/vehicle/f_wheel/steel.sii"
+}

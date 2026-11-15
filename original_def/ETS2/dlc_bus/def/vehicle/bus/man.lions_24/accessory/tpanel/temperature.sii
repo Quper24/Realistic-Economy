@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_int_ui_data : temperature.man.lions_24.tpanel
+{
+	interior_model: "/vehicle/bus/man_lions_24/accessory/tpanel/temperature.pmd"
+
+	ui_path: "/ui/dashboard/man_lions_24_temp_panel.sii"
+	ui_drawable_texture_path: "/vehicle/bus/man_lions_24/accessory/tpanel/tpanel_ui.tobj"
+	ui_drawable_size: (256, 64)
+
+	electric_type: vehicle_interior
+
+	variant: default
+	look: default
+}
+}

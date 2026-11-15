@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std.man.lions_24.r_light
+{
+	name: "@@r_light_standard@@"
+	price: 700
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/r_light/standard"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_light/standard.pmd"
+
+	variant: default
+	look: default
+}
+}

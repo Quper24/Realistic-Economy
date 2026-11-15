@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : daw_143d6.volvo.9700_23.warnsticker
+{
+	name: "@@warnsticker_dead_angle_warning@@"
+	price: 90
+	unlock: 0
+	part_type: aftermarket
+
+	icon: "bus/volvo_9700_23/accessory/warnsticker/angles_morts"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/warnsticker/angles_morts.pmd"
+}
+}

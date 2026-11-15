@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.volvo.9700_23.mirror
+{
+	name: "@@mirror_standard_painted@@"
+	price: 1450
+	unlock: 6
+
+	icon: "bus/volvo_9700_23/accessory/mirror/standard_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/mirror/standard_paint.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/mirror/standard_paint_int.pmd"
+
+	overrides[]: "/def/vehicle/bus/volvo.9700_23/accessory/int_display/empty.sii"
+
+	variant: default
+	look: default
+}
+}

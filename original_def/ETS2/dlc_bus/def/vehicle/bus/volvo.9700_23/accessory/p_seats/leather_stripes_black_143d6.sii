@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : l_s_bk_143d6.volvo.9700_23.p_seats
+{
+	name: "@@p_seats_leather_stripes_black@@"
+	price: 64800
+	unlock: 10
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/p_seats/leather_143d6_int"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/p_seats/leather_143d6.pmd"
+	interior_model: "/vehicle/bus/volvo_9700_23/accessory/p_seats/leather_143d6_int.pmd"
+
+	variant: default
+	look: default
+}
+}

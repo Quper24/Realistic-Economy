@@ -10,8 +10,8 @@ country_data : country.data.jalisco
 
 	pos:(-41000, 0, 105000)
 
-	fuel_price: 1.453135	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.284888
+	fuel_price: 1.458284	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.289441
 
 	lights_mandatory: false
 	imperial_units: false	

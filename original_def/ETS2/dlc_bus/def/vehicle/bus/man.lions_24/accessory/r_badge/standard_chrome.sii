@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_chr.man.lions_24.r_badge
+{
+	name: "@@badge_standard_chromed@@"
+	price: 45
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/r_badge/standard_chrome"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_badge/standard_chrome.pmd"
+
+	variant: default
+	look: default
+}
+}

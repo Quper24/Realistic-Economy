@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_rim_data : volvo.acover
+{
+	name: "@@fcover_volvo_chromed@@"
+	price: 900
+	unlock: 7
+
+	icon: "bus/upgrade/wheel/cover/front_hub_cover_volvo_chrome"
+	part_type: aftermarket
+
+	model: "/vehicle/bus/upgrade/wheel/cover/front_hub_cover_volvo_chrome.pmd"
+
+	paintable: false
+
+	suitable_for[]: "*.volvo.*.chassis"
+}
+}

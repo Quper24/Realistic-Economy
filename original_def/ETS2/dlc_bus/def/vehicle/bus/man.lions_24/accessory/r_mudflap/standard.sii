@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std.man.lions_24.r_mudflap
+{
+	name: "@@mudflap_standard@@"
+	price: 120
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/r_mudflap/standard"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_mudflap/standard.pmd"
+
+	variant: default
+	look: default
+}
+}

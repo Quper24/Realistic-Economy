@@ -10,8 +10,8 @@ country_data : country.data.california
 
 	pos: (-100000, 0, 4000)
 
-	fuel_price: 2.158418	# 1 liter = 0.264172052 US gallons
-	petrol_price: 1.519306
+	fuel_price: 2.102942	# 1 liter = 0.264172052 US gallons
+	petrol_price: 1.472469
 
 	lights_mandatory: false
 	imperial_units: true

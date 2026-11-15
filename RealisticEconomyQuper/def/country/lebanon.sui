@@ -9,7 +9,7 @@ country_data: country.data.lebanon
 
 	pos:(115500, 0, 78500)
 
-	fuel_price: 1.280079
+	fuel_price: 1.260487
 
 	lights_mandatory: false
 	leftside_traffic: false

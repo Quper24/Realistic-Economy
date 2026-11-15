@@ -10,8 +10,8 @@ country_data : country.data.rhodei
 
 	pos:(102300, 0, -28500)
 
-	fuel_price: 1.637153	# 1 liter = 0.264172052 US gallons
-	petrol_price: 1.063108
+	fuel_price: 1.596497	# 1 liter = 0.264172052 US gallons
+	petrol_price: 1.016719
 
 	lights_mandatory: false
 	imperial_units: true

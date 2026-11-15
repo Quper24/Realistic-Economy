@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : std.volvo.9700_23.r_light
+{
+	name: "@@r_light_standard@@"
+	price: 700
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/volvo_9700_23/accessory/r_light/standard"
+
+	exterior_model: "/vehicle/bus/volvo_9700_23/accessory/r_light/standard.pmd"
+}
+}

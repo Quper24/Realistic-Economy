@@ -4,7 +4,7 @@ SiiNunit
 	{
 
 		# Package version can be any string with any length.
-		package_version: "1.62.3"
+		package_version: "1.62.4"
 		compatible_versions[]: "1.62.*"
 
 		# Display name can be any string with any length.

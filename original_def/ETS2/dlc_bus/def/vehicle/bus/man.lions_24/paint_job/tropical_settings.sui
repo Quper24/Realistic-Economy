@@ -1,0 +1,6 @@
+	name: "@@pj_tropical_motion@@"
+	price: 34900
+	unlock: 24
+	airbrush: true
+	icon: "bus/upgrade/paintjob/shared/tropical"
+	part_type: "aftermarket"

@@ -1,0 +1,6 @@
+# Configuration of the sounds for the specific bus.
+	sounds:4
+	sounds[]: "air_brake|/sound/bus/effects_air_brake_3.soundref"
+	sounds[]: "air_cutoff|/sound/bus/effects_air_cutoff_coach_1.soundref"
+	sounds[]: "reverse|/sound/truck/default/effects_reverse_2.soundref"
+	sounds[]: "noise_suspension|/def/vehicle/bus/scania.touring_23/chassis/noise_suspension.soundref"

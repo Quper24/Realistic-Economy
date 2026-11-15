@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_rim_data : 3_man.acover
+{
+	name: "@@fcover_man_pacific@@"
+	price: 750
+	unlock: 15
+	icon: "cover/front_hub_cover_03_man"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/cover/front_hub_cover_03.pmd"
+	look: "man"
+	
+	suitable_for[]: "*.man.*.chassis"
+}
+}

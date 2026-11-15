@@ -1,0 +1,61 @@
+glass_pane_data : .volvo.9700_23.pane.front
+{
+	locator: f_glasspane
+	size: (2.48184, 1.05158)
+	edge_angle: 50
+	wipers[]: .volvo.9700_23.pane.wiper1
+	wipers[]: .volvo.9700_23.pane.wiper2
+	depth_texture: "/vehicle/bus/volvo_9700_23/interior/f_glasspane_depth.tobj"
+	mask_texture: "/vehicle/bus/volvo_9700_23/interior/f_glasspane_mask.tobj"
+	depth_range: 0.29852
+}
+
+wiper_data : .volvo.9700_23.pane.wiper1
+{
+	center_bone: wiper_l_tip
+	length: 1.0
+}
+
+wiper_data : .volvo.9700_23.pane.wiper2
+{
+	center_bone: wiper_r_tip
+	length: 1.0
+}
+glass_pane_data : .volvo.9700_23.pane.drv_window
+{
+	locator: drv_window
+	size: (0.42200, 0.70000)
+
+	openable_window_bone: l_wnd
+	mask_texture: "/vehicle/bus/volvo_9700_23/interior/drv_window_mask.tobj"
+}
+glass_pane_data : .volvo.9700_23.pane.drv_w_nm
+{
+	locator: drv_w_nm
+	size: (0.87464, 0.85096)
+
+	mask_texture: "/vehicle/bus/volvo_9700_23/interior/drv_w_nm_mask.tobj"
+}
+glass_pane_data : .volvo.9700_23.pane.door
+{
+	locator: door_gpane
+	size: (0.71120, 1.41233)
+
+	openable_window_bone: f_door_1
+	mask_texture: "/vehicle/bus/volvo_9700_23/interior/door_gpane_mask.tobj"
+}
+glass_pane_data : .volvo.9700_23.pane.stairs
+{
+	locator: stairs_gpane
+	size: (0.99, 0.84)
+}
+glass_pane_data : .volvo.9700_23.pane.bdrv
+{
+	locator: bdrv_gpane
+	size: (0.33, 0.74)
+}
+glass_pane_data : .volvo.9700_23.pane.r_side
+{
+	locator: r_side
+	size: (3.22, 0.87)
+}

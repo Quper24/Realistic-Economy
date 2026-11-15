@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : std_gr_137h6.scania.touring_23.carpet
+{
+	name: "@@carpet_standard_gray@@"
+	price: 2900
+	unlock: 8
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/carpet/flooring_137h6_int_crpt_gray"
+
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/carpet/flooring_137h6_int.pmd"
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/carpet/flooring_137h6.pmd"
+
+	variant: default
+	look: crpt_gray
+
+	suitable_for[]: "137h6.scania.touring_23.cabin"
+}
+}

@@ -1,0 +1,22 @@
+SiiNunit
+{
+ferry_connection : conn.hirtshals.seydisfjodur {
+	price: 6964
+	price_bus: 5575
+	time: 3840
+	distance: 1580
+
+	connection_positions[0]: (-72385, 0, -10067402)
+	connection_positions[1]: (-1667938, 0, -10135436)
+	connection_positions[2]: (-3240513, 0, -10934930)
+	connection_positions[3]: (-13204129, 0, -25139963)
+	connection_positions[4]: (-13407139, 0, -25127520)
+
+	connection_directions[0]: (-0.999092, 0.000000, -0.042601)
+	connection_directions[1]: (-0.996715, 0.000000, -0.080991)
+	connection_directions[2]: (-0.559520, 0.000000, -0.828817)
+	connection_directions[3]: (-0.573885, -0.000046, -0.818936)
+	connection_directions[4]: (-0.805964, 0.000000, 0.591964)
+
+}
+}

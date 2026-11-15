@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data :  exc.scania.touring_23.steering_w
+{
+	name: "@@steering_w_exclusive@@"
+	price: 950
+	unlock: 8
+	part_type: factory
+
+	electric_type: vehicle_interior
+
+	icon: "bus/scania_touring_23/accessory/steering_w/exclusive_int"
+
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/steering_w/exclusive_int.pmd"
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/steering_w/exclusive.pmd"
+}
+}

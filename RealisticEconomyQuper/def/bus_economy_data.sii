@@ -5,6 +5,10 @@ SiiNunit
 		# Maximum number of stops for one bus line, including the source stop (so must be at least 2)
 		stops_per_route_max: 15
 
+		fixed_revenue: 100
+		revenue_per_km: 2.5
+		abandoned_job_fine: 300
+
 		# how many routes will be generated from each city
 		#
 		departures_per_city_min: 4

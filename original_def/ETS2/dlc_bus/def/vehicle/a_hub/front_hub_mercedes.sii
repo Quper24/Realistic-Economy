@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_rim_data : mercedes.ahub
+{
+	name: "@@fhub_giant_mercedes@@"
+	price: 1050
+	unlock: 16
+	icon: "hub/front_hub_mercedes"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/hub/front_hub_mercedes.pmd"
+
+	conflict_with[]: "1.acover"
+	conflict_with[]: "dragon.acover"
+	conflict_with[]: "5_paint.acover"
+	conflict_with[]: "5.acover"
+	conflict_with[]: "4_paint.acover"
+	conflict_with[]: "4.acover"
+	conflict_with[]: "1_paint.acover"
+	conflict_with[]: "3.acover"
+	conflict_with[]: "3_daf.acover"
+	conflict_with[]: "3_iveco.acover"
+	conflict_with[]: "3_man.acover"
+	conflict_with[]: "3_renault.acover"
+	conflict_with[]: "3_mercedes.acover"
+	conflict_with[]: "3_scania.acover"
+	conflict_with[]: "3_volvo.acover"
+	
+	suitable_for[]: "*.mercedes.*.chassis"
+}
+}

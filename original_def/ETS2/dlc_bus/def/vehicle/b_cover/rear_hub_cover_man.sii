@@ -1,0 +1,18 @@
+SiiNunit
+{
+	accessory_rim_data : man.bcover
+	{
+	name: "@@rcover_man_chromed@@"
+	price: 1275
+	unlock: 0
+
+	icon: "bus/upgrade/wheel/cover/rear_hub_cover_man_chrome"
+	part_type: aftermarket
+
+	model: "/vehicle/bus/upgrade/wheel/cover/rear_hub_cover_man_chrome.pmd"
+
+	paintable: false
+
+	suitable_for[]: "*.man.lions_24.chassis"
+	}
+}

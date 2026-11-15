@@ -188,49 +188,49 @@
 		currency_sign3[]: ""
 
 		currency_code[]: "CAD"
-		currency_ratio[]: 1.4009
+		currency_ratio[]: 1.4239
 		currency_sign1[]: ""
 		currency_sign2[]: "$"
 		currency_sign3[]: ""
 
 		currency_code[]: "MXN"
-		currency_ratio[]: 18.6631
+		currency_ratio[]: 18.5972
 		currency_sign1[]: ""
 		currency_sign2[]: "$"
 		currency_sign3[]: ""
 
 		currency_code[]: "EUR"
-		currency_ratio[]: 0.89197
+		currency_ratio[]: 0.90285
 		currency_sign1[]: ""
 		currency_sign2[]: "€"
 		currency_sign3[]: ""
 
 		currency_code[]: "RUB"
-		currency_ratio[]: 82.1386
+		currency_ratio[]: 82.1516
 		currency_sign1[]: ""
 		currency_sign2[]: "₽"
 		currency_sign3[]: ""
 
 		currency_code[]: "UAH"
-		currency_ratio[]: 45.399
+		currency_ratio[]: 45.451
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " гр"
 
 		currency_code[]: "KZT"
-		currency_ratio[]: 450.45
+		currency_ratio[]: 444.8
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " тг"
 
 		currency_code[]: "BYN"
-		currency_ratio[]: 2.9829
+		currency_ratio[]: 3.0013
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: "руб"
 
 		currency_code[]: "CNY"
-		currency_ratio[]: 6.6637
+		currency_ratio[]: 6.6646
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " CNY"

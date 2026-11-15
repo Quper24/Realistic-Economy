@@ -1,0 +1,24 @@
+	name: "@@pj_the_divider@@"
+	price: 18500
+	unlock: 12
+	base_color_locked: false
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.165144, 0.423247, 0.234551)
+	color_variant[]: (0.009724, 0.132868, 0.072272)
+	color_variant[]: (0.025187, 0.102242, 0.070367)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.034340, 0.266356, 0.623960)
+	color_variant[]: (0.015996, 0.038210, 0.057805)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.558340, 0.019382, 0.019382)
+	color_variant[]: (0.015996, 0.038210, 0.057805)
+	color_variant[]: (0.346704, 0.401957, 0.434132)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	icon: "bus/upgrade/paintjob/shared/elevation"
+	mask_b_color: (0.346704, 0.533276, 0.723055)
+	mask_b_locked: false
+	mask_g_color: (0.000000, 0.063017, 0.327778)
+	mask_g_locked: false
+	mask_r_color: (0.000000, 0.138432, 1.000000)
+	mask_r_locked: false
+	part_type: "aftermarket"

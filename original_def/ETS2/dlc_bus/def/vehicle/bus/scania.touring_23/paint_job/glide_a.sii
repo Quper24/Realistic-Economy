@@ -1,0 +1,9 @@
+SiiNunit
+{
+accessory_paint_job_data : glide_a.scania.touring_23.paint_job
+{
+@include "glide_settings.sui"
+	paint_job_mask: "/vehicle/bus/upgrade/paintjob/scania_touring_23/glide/pjm_at_0x2048_size_4096x2048.tobj"
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+}
+}

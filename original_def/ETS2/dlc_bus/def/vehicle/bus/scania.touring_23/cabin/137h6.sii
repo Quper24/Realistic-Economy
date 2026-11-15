@@ -1,0 +1,64 @@
+SiiNunit
+{
+accessory_cabin_data : 137h6.scania.touring_23.cabin
+{
+	name: "@@busbody_hd_137m_6x2_4@@"
+	price: 112000
+	unlock: 8
+	part_type: factory
+
+	icon: "bus/scania_touring_23/cabin/cab_137h6"
+
+	model: "/vehicle/bus/scania_touring_23/cabin/cab_137h6.pmd"
+	collision: "/vehicle/bus/scania_touring_23/cabin/cab_137h6.pmc"
+	variant: Default
+	look: default
+
+	wiper_model: "/vehicle/bus/scania_touring_23/cabin/wiper.pmd"
+	wiper_anim: "/vehicle/bus/scania_touring_23/cabin/wiper_anim.pma"
+
+	windows_model: "/vehicle/bus/scania_touring_23/cabin/win_open.pmd"
+	left_window_anim: "/vehicle/bus/scania_touring_23/cabin/left_window_anim.pma"
+
+	drl_with_headlights: 0.5
+
+	animation[]: .left_shade
+	animation[]: .right_shade
+	animation[]: .entrance
+
+	defaults[]: "/def/vehicle/bus/scania.touring_23/chassis/137_6x24.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/interior/standard_137h6.sii"
+	defaults[]: "/def/vehicle/bus/scania.touring_23/paint_job/color1_b.sii"
+
+	suspension: false
+	doors: 2
+
+@include "sound.sui"
+}
+
+vehicle_animation_data : .left_shade
+{
+	type: windscreen_left_shade
+
+	anim: "/vehicle/bus/scania_touring_23/cabin/windscreen_left_shade_anim.pma"
+	model: "/vehicle/bus/scania_touring_23/cabin/windscreen.pmd"
+}
+
+vehicle_animation_data : .right_shade
+{
+	type: windscreen_right_shade
+
+	anim: "/vehicle/bus/scania_touring_23/cabin/windscreen_right_shade_anim.pma"
+	model: "/vehicle/bus/scania_touring_23/cabin/windscreen.pmd"
+}
+
+vehicle_animation_data : .entrance
+{
+	type: entrance_doors
+
+	anim: "/vehicle/bus/scania_touring_23/cabin/entrance.pma"
+	model: "/vehicle/bus/scania_touring_23/cabin/doors.pmd"
+
+	extend_retract_duration: (8.0,7.0)
+}
+}

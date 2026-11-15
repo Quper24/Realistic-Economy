@@ -1,0 +1,4 @@
+	gps_path: "/ui/dashboard/scania_touring_23_gps.sii"
+	gps_drawable_size: (512, 256)
+	dashboard_path: "/ui/dashboard/scania_touring_23.sii"
+	dashboard_drawable_size: (512, 512)

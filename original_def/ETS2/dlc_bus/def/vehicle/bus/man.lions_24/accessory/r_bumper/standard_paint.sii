@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.man.lions_24.r_bumper
+{
+	name: "@@bumper_standard_painted@@"
+	price: 960
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/r_bumper/standard_paint"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/r_bumper/standard_paint.pmd"
+
+	variant: default
+	look: default
+}
+}

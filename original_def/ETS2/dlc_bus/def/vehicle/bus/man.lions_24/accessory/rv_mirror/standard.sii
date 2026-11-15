@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : std.man.lions_24.rv_mirror
+{
+
+	name: "@@mirror_standard@@"
+	price: 150
+	unlock: 0
+
+	icon: "bus/man_lions_24/accessory/rv_mirror/standard_int"
+	part_type: factory
+
+	exterior_model: "/vehicle/bus/man_lions_24/accessory/rv_mirror/standard.pmd"
+	interior_model: "/vehicle/bus/man_lions_24/accessory/rv_mirror/standard_int.pmd"
+
+	variant: default
+	look: default
+}
+}

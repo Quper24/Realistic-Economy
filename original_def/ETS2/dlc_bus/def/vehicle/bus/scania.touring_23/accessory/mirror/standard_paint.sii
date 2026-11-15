@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : std_pnt.scania.touring_23.mirror
+{
+	name: "@@mirror_standard_painted@@"
+	price: 1450
+	unlock: 6
+	part_type: factory
+
+	icon: "bus/scania_touring_23/accessory/mirror/standard_paint"
+
+	exterior_model: "/vehicle/bus/scania_touring_23/accessory/mirror/standard_paint.pmd"
+	interior_model: "/vehicle/bus/scania_touring_23/accessory/mirror/standard_paint_int.pmd"
+}
+}

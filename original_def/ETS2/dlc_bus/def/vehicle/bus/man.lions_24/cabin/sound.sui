@@ -1,0 +1,6 @@
+# Configuration of the sounds for the specific truck.
+	sounds:4
+	sounds[]: "horn|/def/vehicle/bus/man.lions_24/cabin/sound_horn.soundref"
+	sounds[]: "air_horn|/def/vehicle/bus/man.lions_24/cabin/sound_airhorn.soundref"
+	sounds[]: "aero_noise|/sound/truck/default/noise_aero.soundref"
+	sounds[]: "rain_noise|/sound/bus/noise_rain_coach.soundref"

@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_chassis_data : 129_4x2.scania.touring_23.chassis
+{
+	name: "@@chassis_4x2@@"
+	price: 76000
+	unlock: 0
+	part_type: factory
+
+	icon: "bus/share/chassis/chassis_4x2"
+
+	info[]: "12.9 @@unit_m@@, @@chassis_4x2@@"
+
+	model: "/vehicle/bus/scania_touring_23/chassis/chs_129_4x2.pmd"
+	collision: "/vehicle/bus/scania_touring_23/chassis/chs_129_4x2.pmc"
+	variant: Default
+	look: Default
+
+	extended_shadow_texture: "/vehicle/bus/scania_touring_23/ui_shadow_129_4x2.tobj"
+	extended_shadow_intensity: 0.95
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+
+	ui_shadow: "/vehicle/bus/scania_touring_23/chassis/ui_shadow_129_4x2.pmd"
+
+	adblue_tank_size: 60.0
+
+	residual_travel[]: 0.12
+	residual_travel[]: 0.08
+
+	powered_axle[]: false
+	powered_axle[]: true
+
+	suspension_class: bus
+
+	steerable_axle[]: true
+	steerable_axle[]: false
+
+	max_steering_angle: 51
+
+	kerb_weight[]: 5000
+	kerb_weight[]: 8500
+
+	cog_height: 1.2
+
+	passenger_capacity: 53
+
+	lamp_setup: "/def/vehicle/bus/scania.touring_23/lamp_setup.sii"
+
+	suitable_for[]: "129h4.scania.touring_23.cabin"
+
+	defaults[]: "/def/vehicle/bus/scania.touring_23/accessory/tank/500l.sii"
+
+@include "sound.sui"
+}
+}

@@ -1,0 +1,24 @@
+	name: "@@pj_landmark_hopper@@"
+	price: 22000
+	unlock: 20
+	base_color_locked: false
+	color_variant[]: (0.577555, 0.005182, 0.027321)
+	color_variant[]: (0.376262, 0.006514, 0.024162)
+	color_variant[]: (0.708376, 0.708376, 0.708376)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (0.637597, 0.693872, 0.745375)
+	color_variant[]: (0.930111, 0.391552, 0.002428)
+	color_variant[]: (0.068478, 0.114445, 0.165144)
+	color_variant[]: (0.637597, 0.693872, 0.745375)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	color_variant[]: (1.000000, 1.000000, 1.000000)
+	icon: "bus/upgrade/paintjob/shared/city"
+	mask_b_color: (0.356400, 0.672416, 0.623960)
+	mask_b_locked: false
+	mask_g_color: (0.184488, 0.545724, 0.490998)
+	mask_g_locked: false
+	mask_r_color: (0.057805, 0.417885, 0.351514)
+	mask_r_locked: false
+	part_type: "aftermarket"
