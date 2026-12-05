@@ -10,8 +10,8 @@ country_data : country.data.saskatchew
 
 	pos:(-33500, 0, -92000)
 
-	fuel_price: 1.677435	# 1 US gallon = 3.78541178 liter Regina
-	petrol_price: 1.227263
+	fuel_price: 1.735989	# 1 US gallon = 3.78541178 liter Regina
+	petrol_price: 1.239391
 
 	lights_mandatory: false
 	imperial_units: false

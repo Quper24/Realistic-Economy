@@ -10,8 +10,8 @@ country_data : country.data.nayarit
 
 	pos:(-48000, 0, 96000)
 
-	fuel_price: 1.467963	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.287291
+	fuel_price: 1.382997	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.213919
 
 	lights_mandatory: false
 	imperial_units: false	

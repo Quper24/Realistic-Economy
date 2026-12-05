@@ -10,8 +10,8 @@ country_data : country.data.novascotia
 
 	pos:(126000, 0, -56500)
 
-	fuel_price: 1.849849	# 1 US gallon = 3.78541178 liter Halifax
-	petrol_price: 1.356837
+	fuel_price: 1.879778	# 1 US gallon = 3.78541178 liter Halifax
+	petrol_price: 1.324963
 
 	lights_mandatory: false
 	imperial_units: false

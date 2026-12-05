@@ -27,7 +27,7 @@
 		late_delivery_max_overtime[1]: 2160	# 12 hours for "normal" deliveries
 		late_delivery_max_overtime[2]: 720	# 4 hours for "urgent" deliveries
 
-		simulation_avg_speed: 45.0	# km/h
+		simulation_avg_speed: 62.0	# km/h (default)
 
 		default_time_zone: -360		# -6 hours
 		default_time_zone_name: "MDT"
@@ -35,9 +35,9 @@
 		maximum_driving_time: 840	# how long the driver can legally drive (in minutes) 14 hours
 		sleeping_time: 600			# length of (mandatory) sleep (in minutes) 10 hours
 
-		delivery_window[0]: 800		# easy
-		delivery_window[1]: 500		# medium
-		delivery_window[2]: 180		# hard
+		delivery_window[0]: 1200		# easy (+50%)
+		delivery_window[1]: 750		# medium (+50%)
+		delivery_window[2]: 270		# hard (+50%)
 
 		delivery_window_coef[0]: 1.0	# easy
 		delivery_window_coef[1]: 1.15	# medium  revenue coef
@@ -188,49 +188,49 @@
 		currency_sign3[]: ""
 
 		currency_code[]: "CAD"
-		currency_ratio[]: 1.4239
+		currency_ratio[]: 1.4257
 		currency_sign1[]: ""
 		currency_sign2[]: "$"
 		currency_sign3[]: ""
 
 		currency_code[]: "MXN"
-		currency_ratio[]: 18.5972
+		currency_ratio[]: 19.7542
 		currency_sign1[]: ""
 		currency_sign2[]: "$"
 		currency_sign3[]: ""
 
 		currency_code[]: "EUR"
-		currency_ratio[]: 0.90285
+		currency_ratio[]: 0.92401
 		currency_sign1[]: ""
 		currency_sign2[]: "€"
 		currency_sign3[]: ""
 
 		currency_code[]: "RUB"
-		currency_ratio[]: 82.1516
+		currency_ratio[]: 83.3782
 		currency_sign1[]: ""
 		currency_sign2[]: "₽"
 		currency_sign3[]: ""
 
 		currency_code[]: "UAH"
-		currency_ratio[]: 45.451
+		currency_ratio[]: 45.218
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " гр"
 
 		currency_code[]: "KZT"
-		currency_ratio[]: 444.8
+		currency_ratio[]: 458.04
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " тг"
 
 		currency_code[]: "BYN"
-		currency_ratio[]: 3.0013
+		currency_ratio[]: 3.0351
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: "руб"
 
 		currency_code[]: "CNY"
-		currency_ratio[]: 6.6646
+		currency_ratio[]: 6.6593
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " CNY"

@@ -10,8 +10,8 @@ country_data : country.data.colima
 
 	pos:(-44522, 0, 116337)
 
-	fuel_price: 1.452369	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.281376
+	fuel_price: 1.36781	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.206832
 
 	lights_mandatory: false
 	imperial_units: false	

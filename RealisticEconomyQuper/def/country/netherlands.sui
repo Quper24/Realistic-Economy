@@ -10,7 +10,7 @@ country_data : country.data.netherlands
 
 	pos: (-15575, 0, -9660)
 
-	fuel_price: 2.3606
+	fuel_price: 2.1963
 
 	lights_mandatory: true
 	driving_tired_offence: true

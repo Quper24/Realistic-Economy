@@ -10,8 +10,8 @@ country_data : country.data.northterrr
 
 	pos:(-49000, 0, -150500)
 
-	fuel_price: 1.515556	# 1 US gallon = 3.78541178 liter Yellowknife
-	petrol_price: 1.273264
+	fuel_price: 1.568352	# 1 US gallon = 3.78541178 liter Yellowknife
+	petrol_price: 1.264642
 
 	lights_mandatory: false
 	imperial_units: false

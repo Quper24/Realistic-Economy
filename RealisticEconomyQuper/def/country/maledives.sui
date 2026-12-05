@@ -10,7 +10,7 @@ country_data : country.data.maledives
 
 	pos: (433692, 0, 105000)
 
-	fuel_price: 1.026559
+	fuel_price: 1.047959
 
 	lights_mandatory: false
 	imperial_units: true

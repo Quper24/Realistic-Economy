@@ -10,8 +10,8 @@ country_data : country.data.tamaulip
 
 	pos:(-11580, 0, 86370)
 
-	fuel_price: 1.420644	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.178672
+	fuel_price: 1.336931	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.109131
 
 	lights_mandatory: false
 	imperial_units: false	

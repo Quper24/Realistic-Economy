@@ -10,8 +10,8 @@ country_data : country.data.kbritcolum
 
 	pos: (-93910, 0, -116700)
 
-	fuel_price: 1.979072	# 1 US gallon = 3.78541178 liter Victoria
-	petrol_price: 1.473067
+	fuel_price: 1.986042	# 1 US gallon = 3.78541178 liter Victoria
+	petrol_price: 1.426317
 
 	lights_mandatory: true
 	imperial_units: false

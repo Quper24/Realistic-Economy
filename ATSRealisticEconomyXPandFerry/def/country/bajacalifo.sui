@@ -10,8 +10,8 @@ country_data : country.data.bajacalifo
 
 	pos:(-95000, 0, 38000)
 
-	fuel_price: 1.407739	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.231368
+	fuel_price: 1.320226	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.159247
 
 	lights_mandatory: false
 	imperial_units: false	

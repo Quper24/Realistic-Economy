@@ -10,8 +10,8 @@ country_data : country.data.guanajua
 
 	pos:(-27766, 0, 104478)
 
-	fuel_price: 1.453982	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.282451
+	fuel_price: 1.36781	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.207844
 
 	lights_mandatory: false
 	imperial_units: false	

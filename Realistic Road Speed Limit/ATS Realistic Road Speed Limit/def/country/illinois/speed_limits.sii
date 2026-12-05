@@ -10,68 +10,68 @@ SiiNunit
 
 ## Illinois ##
 
-country_speed_limit : .speed_limit.car {
 
+country_speed_limit : .speed_limit.car {
 	vehicle_speed_class: car
 
 	lane_speed_class[]: 	local_road
-	limit[]: 		65
+	limit[]: 55
 	urban_limit[]:  	35
-	max_limit[]:		65
+	max_limit[]: 55
 
 	lane_speed_class[]: 	divided_road
-	limit[]: 		75
+	limit[]: 65
 	urban_limit[]:  	35
-	max_limit[]:		75
+	max_limit[]: 65
 
 	lane_speed_class[]: 	freeway
-	limit[]: 		80
-	urban_limit[]:  	75
-	max_limit[]:		80
+	limit[]: 70
+	urban_limit[]: 55
+	max_limit[]: 70
 }
 
-country_speed_limit : .speed_limit.truck {
 
+country_speed_limit : .speed_limit.truck {
 	vehicle_speed_class: truck
 
 	lane_speed_class[]: 	local_road
-	limit[]: 		65
+	limit[]: 55
 	urban_limit[]:  	35
-	max_limit[]:		65
+	max_limit[]: 55
 
 	lane_speed_class[]: 	divided_road
-	limit[]: 		75
+	limit[]: 65
 	urban_limit[]:  	35
-	max_limit[]:		75
+	max_limit[]: 65
 
 	lane_speed_class[]: 	freeway
-	limit[]: 		80
-	urban_limit[]:  	75
-	max_limit[]:		80
+	limit[]: 70
+	urban_limit[]: 55
+	max_limit[]: 70
 }
 
-country_speed_limit : .speed_limit.bus {
 
+country_speed_limit : .speed_limit.bus {
 	vehicle_speed_class: bus
 
 	lane_speed_class[]: 	local_road
-	limit[]: 		65
+	limit[]: 55
 	urban_limit[]:  	35
-	max_limit[]:		65
+	max_limit[]: 55
 
 	lane_speed_class[]: 	divided_road
-	limit[]: 		75
+	limit[]: 65
 	urban_limit[]:  	35
-	max_limit[]:		75
+	max_limit[]: 65
 
 	lane_speed_class[]: 	freeway
-	limit[]: 		80
-	urban_limit[]:  	75
-	max_limit[]:		80
+	limit[]: 70
+	urban_limit[]: 55
+	max_limit[]: 70
 }
 
-country_speed_limit : .speed_limit.train {
 
+country_speed_limit : .speed_limit.train {
 	vehicle_speed_class: train
 
 	lane_speed_class[]: 	rail_train
@@ -79,8 +79,8 @@ country_speed_limit : .speed_limit.train {
 	urban_limit[]:  	35
 }
 
-country_speed_limit : .speed_limit.tram {
 
+country_speed_limit : .speed_limit.tram {
 	vehicle_speed_class: tram
 
 	lane_speed_class[]: 	rail_tram

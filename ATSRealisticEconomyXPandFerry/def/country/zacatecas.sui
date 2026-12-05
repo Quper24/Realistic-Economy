@@ -10,8 +10,8 @@ country_data : country.data.zacatecas
 
 	pos:(-37000, 0, 87000)
 
-	fuel_price: 1.457746	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.290517
+	fuel_price: 1.370341	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.213919
 
 	lights_mandatory: false
 	imperial_units: false	

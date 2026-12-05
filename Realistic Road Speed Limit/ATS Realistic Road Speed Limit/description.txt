@@ -1,0 +1,19 @@
+[blue]ATS Realistic Road Speed Limit
+
+[green]English:
+[normal]
+Adjusts AI traffic speed profiles by region for American Truck Simulator.
+Includes ATS 1.62 AI traffic settings and legacy speed-variation parameters for occasional AI speed variation. Their effect depends on the game version.
+
+This mod affects AI traffic. It does not change map road signs or the player's speed-limit display.
+
+Compatible with ATS 1.62.x.
+
+[green]Русский:
+[normal]
+Настраивает скоростные профили ИИ-трафика по регионам для American Truck Simulator.
+Включает настройки ИИ-трафика ATS 1.62 и устаревшие параметры вариации скорости ИИ. Их действие зависит от версии игры.
+
+Мод влияет на ИИ-трафик. Он не меняет дорожные знаки на карте и отображаемое ограничение скорости игрока.
+
+Совместим с ATS 1.62.x.

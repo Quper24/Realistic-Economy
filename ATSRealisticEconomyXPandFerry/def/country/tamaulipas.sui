@@ -9,7 +9,7 @@ country_data : country.data.tamaulipas
 
 	pos: (-11900, 0, 79200)
 
-	fuel_price: 1.420644
+	fuel_price: 1.336931
 
 	lights_mandatory: false
 	imperial_units: false

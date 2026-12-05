@@ -10,8 +10,8 @@ country_data: country.data.kmanitoba
 
 	pos:(-6600, 0, -102000)
 
-	fuel_price: 1.700962	# 1 US gallon = 3.78541178 liter Winnipeg
-	petrol_price: 1.204439
+	fuel_price: 1.748615	# 1 US gallon = 3.78541178 liter Winnipeg
+	petrol_price: 1.213439
 
 	lights_mandatory: true
 	imperial_units: false

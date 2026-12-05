@@ -10,8 +10,8 @@ country_data : country.data.newfoundla
 
 	pos:(119500, 0, -103000)
 
-	fuel_price: 1.884262	# 1 US gallon = 3.78541178 liter St. John's
-	petrol_price: 1.500808
+	fuel_price: 1.927474	# 1 US gallon = 3.78541178 liter St. John's
+	petrol_price: 1.475766
 
 	lights_mandatory: false
 	imperial_units: false

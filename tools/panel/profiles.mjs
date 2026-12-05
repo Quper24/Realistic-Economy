@@ -69,6 +69,17 @@ export function profileDraft(economy, request, replaceField, metadata) {
         raw => String(scale(Number(raw), factor, field))));
     }
   }
+  if (economy.mod.profile === 'Hard' && economy.mod.currency === 'EUR') {
+    const file = 'def/bus_economy_data.sii';
+    let timetable = sources.get(file);
+    for (const [key, value] of [
+      ['offer_time_factor', 1], ['tourist_offer_time_factor', 1.3],
+      ['offer_additional_time_stage_m', 15], ['tourist_offer_additional_time_stage_m', 15]
+    ]) {
+      timetable = replaceField(timetable, key, () => String(value));
+    }
+    sources.set(file, timetable);
+  }
   const files = new Map([...base, ...sources]);
   for (const [file, after] of files) {
     const previous = before.get(file);

@@ -48,9 +48,9 @@ SiiNunit
 		simulation_avg_speed: 65.0 # Trucks have 62.0
 		maximum_driving_time: 840
 		sleeping_time: 600
-		delivery_window[]: 400
-		delivery_window[]: 250
-		delivery_window[]: 90
+		delivery_window[]: 600
+		delivery_window[]: 375
+		delivery_window[]: 135
 
 		# Time buffer where customer time satisfaction is still neutral (outside becomes negative). Depends on urgency.
 		delivery_time_buffer_limit[]: 20

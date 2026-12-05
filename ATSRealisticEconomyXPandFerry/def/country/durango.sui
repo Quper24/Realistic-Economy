@@ -10,8 +10,8 @@ country_data : country.data.durango
 
 	pos:(-46000, 0, 79000)
 
-	fuel_price: 1.46635	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.292668
+	fuel_price: 1.378947	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.217463
 
 	lights_mandatory: false
 	imperial_units: false	

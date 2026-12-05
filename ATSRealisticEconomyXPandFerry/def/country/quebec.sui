@@ -10,8 +10,8 @@ country_data : country.data.quebec
 
 	pos:(94000, 0, -81500)
 
-	fuel_price: 2.005759	# 1 US gallon = 3.78541178 liter Quebec
-	petrol_price: 1.381417
+	fuel_price: 2.042856	# 1 US gallon = 3.78541178 liter Quebec
+	petrol_price: 1.341446
 
 	lights_mandatory: false
 	imperial_units: false

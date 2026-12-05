@@ -10,7 +10,7 @@ country_data : country.data.slovakia
 
 	pos: (32055, 0, 12500)
 
-	fuel_price: 1.965
+	fuel_price: 1.803
 
 	lights_mandatory: true
 	driving_tired_offence: true

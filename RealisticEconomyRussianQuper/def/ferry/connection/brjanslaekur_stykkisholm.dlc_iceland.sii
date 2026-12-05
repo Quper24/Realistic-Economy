@@ -1,9 +1,9 @@
 SiiNunit
 {
 ferry_connection : conn.brjanslaekur.stykkisholm {
-	price: 328
+	price: 14
 	price_bus: 260
-	time: 200
+	time: 133
 	distance: 56
 }
 }

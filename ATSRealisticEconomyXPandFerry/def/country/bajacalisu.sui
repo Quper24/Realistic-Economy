@@ -10,8 +10,8 @@ country_data : country.data.bajacalisu
 
 	pos:(-80000, 0, 65000)
 
-	fuel_price: 1.486245	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.313101
+	fuel_price: 1.39869	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.236193
 
 	lights_mandatory: false
 	imperial_units: false	

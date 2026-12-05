@@ -10,8 +10,8 @@ country_data : country.data.veracruz
 
 	pos:(405, 0, 112894)
 
-	fuel_price: 1.451294	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.2803
+	fuel_price: 1.366292	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.205313
 
 	lights_mandatory: false
 	imperial_units: false	

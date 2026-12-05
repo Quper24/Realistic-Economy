@@ -10,8 +10,8 @@ country_data : country.data.queretaro
 
 	pos:(-19780, 0, 105668)
 
-	fuel_price: 1.446454	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.274385
+	fuel_price: 1.36123	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.202276
 
 	lights_mandatory: false
 	imperial_units: false	

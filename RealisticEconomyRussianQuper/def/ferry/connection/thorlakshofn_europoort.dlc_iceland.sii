@@ -1,9 +1,9 @@
 SiiNunit
 {
 ferry_connection : conn.thorlakshofn.europoort {
-	price: 9124
+	price: 416
 	price_bus: 7299
-	time: 5040
+	time: 4161
 	distance: 2070
 
 	connection_positions[0]: (-18641991, 0, -24671063)

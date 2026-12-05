@@ -10,8 +10,8 @@ country_data : country.data.chihuah
 
 	pos:(-51000, 0, 54000)
 
-	fuel_price: 1.439464	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.205558
+	fuel_price: 1.354142	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.136973
 
 	lights_mandatory: false
 	imperial_units: false	

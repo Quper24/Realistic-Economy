@@ -56,13 +56,13 @@ SiiNunit
 
 		# Factor that multiplies time estimations of bus line offer.
 		# Multiplies also per-country factors in /def/country/<country>/bus_data.sii
-		offer_time_factor: 1.0
+		offer_time_factor: 1.5
 
 		# Additional time per stage added to bus line offer time estimations (in game minutes).
 		offer_additional_time_stage_m: 15
 
 		# Factor that multiplies time estimations of tourist offers.
-		tourist_offer_time_factor: 1.3
+		tourist_offer_time_factor: 1.95
 
 		# Additional time per stage added to tourist offer time estimations (in game minutes).
 		tourist_offer_additional_time_stage_m: 15

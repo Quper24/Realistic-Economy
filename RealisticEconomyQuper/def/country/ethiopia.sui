@@ -10,7 +10,7 @@ country_data : country.data.ethiopia
 
 	pos: (194780, 0, 235995)
 
-	fuel_price: 1.005628
+	fuel_price: 1.025341
 
 	lights_mandatory: false
 	driving_tired_offence: false

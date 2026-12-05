@@ -28,7 +28,7 @@
 		late_delivery_max_overtime[1]: 2160	# 12 hours for "normal" deliveries
 		late_delivery_max_overtime[2]: 720	# 4 hours for "urgent" deliveries
 
-		simulation_avg_speed: 55.0	# km/h
+		simulation_avg_speed: 62.0	# km/h (default)
 
 		default_time_zone: 180		# +2 hours
 		default_time_zone_name: "MSK"
@@ -36,9 +36,9 @@
 		maximum_driving_time: 660	# how long the driver can drive (in minutes)
 		sleeping_time: 540		# length of sleep (in minutes)
 
-		delivery_window[0]: 2400   # easy = 40 часов
-		delivery_window[1]: 1600   # medium = 26 ч 40 мин
-		delivery_window[2]: 800    # hard = 13 ч 20 мин
+		delivery_window[0]: 3600   # easy (+50%)
+		delivery_window[1]: 2400   # medium (+50%)
+		delivery_window[2]: 1200   # hard (+50%)
 
 		delivery_window_coef[0]: 1.0	# easy
 		delivery_window_coef[1]: 1.2	# medium  revenue coef
@@ -195,55 +195,55 @@
 		currency_sign3[]: ""
 
 		currency_code[]: "CHF"
-		currency_ratio[]: 0.91617
+		currency_ratio[]: 0.92141
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " CHF"
 
 		currency_code[]: "CZK"
-		currency_ratio[]: 24.372
+		currency_ratio[]: 24.396
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " Kč"
 
 		currency_code[]: "GBP"
-		currency_ratio[]: 0.83464
+		currency_ratio[]: 0.8339
 		currency_sign1[]: ""
 		currency_sign2[]: "£"
 		currency_sign3[]: ""
 
 		currency_code[]: "PLN"
-		currency_ratio[]: 4.4029
+		currency_ratio[]: 4.4495
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " zł"
 
 		currency_code[]: "HUF"
-		currency_ratio[]: 364.58
+		currency_ratio[]: 370.06
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " Ft"
 
 		currency_code[]: "DKK"
-		currency_ratio[]: 7.4834
+		currency_ratio[]: 7.4768
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " kr"
 
 		currency_code[]: "SEK"
-		currency_ratio[]: 11.0159
+		currency_ratio[]: 11.2319
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " kr"
 
 		currency_code[]: "NOK"
-		currency_ratio[]: 10.4854
+		currency_ratio[]: 10.7145
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " kr"
 
 		currency_code[]: "RUB"
-		currency_ratio[]: 92.1924
+		currency_ratio[]: 90.2736
 		currency_sign1[]: ""
 		currency_sign2[]: "₽"
 		currency_sign3[]: ""
@@ -255,19 +255,19 @@
 		currency_sign3[]: ""
 
 		currency_code[]: "RON"
-		currency_ratio[]: 5.3479
+		currency_ratio[]: 5.3507
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " lei"
 
 		currency_code[]: "TRY"
-		currency_ratio[]: 56.17
+		currency_ratio[]: 55.142
 		currency_sign1[]: ""
 		currency_sign2[]: "₺"
 		currency_sign3[]: ""
 
 		currency_code[]: "ALL"
-		currency_ratio[]: 91.06
+		currency_ratio[]: 89.66
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " lek"
@@ -279,37 +279,37 @@
 		currency_sign3[]: ""
 
 		currency_code[]: "MKD"
-		currency_ratio[]: 61.626
+		currency_ratio[]: 61.746
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " ден"
 
 		currency_code[]: "RSD"
-		currency_ratio[]: 117.72
+		currency_ratio[]: 117.77
 		currency_sign1[]: ""
 		currency_sign2[]: "дин "
 		currency_sign3[]: ""
 
 		currency_code[]: "UAH"
-		currency_ratio[]: 50.897
+		currency_ratio[]: 48.937
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " грн"
 
 		currency_code[]: "KZT"
-		currency_ratio[]: 505
+		currency_ratio[]: 495.71
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " тг"
 
 		currency_code[]: "BYN"
-		currency_ratio[]: 3.3442
+		currency_ratio[]: 3.2847
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " руб"
 
 		currency_code[]: "CNY"
-		currency_ratio[]: 7.4708
+		currency_ratio[]: 7.207
 		currency_sign1[]: ""
 		currency_sign2[]: ""
 		currency_sign3[]: " CNY"

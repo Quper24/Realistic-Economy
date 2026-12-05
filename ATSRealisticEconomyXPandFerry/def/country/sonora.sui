@@ -10,8 +10,8 @@ country_data : country.data.sonora
 
 	pos:(-71000, 0, 47000)
 
-	fuel_price: 1.451294	# 1 US gallon = 3.78541178 liter
-	petrol_price: 1.248037
+	fuel_price: 1.365279	# 1 US gallon = 3.78541178 liter
+	petrol_price: 1.17494
 
 	lights_mandatory: false
 	imperial_units: false	
